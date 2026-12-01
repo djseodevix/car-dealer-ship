@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-dim":"#dcdad4","outline-variant":"#e7bdb8","on-surface":"#1c1c18","primary-fixed":"#ffdad6","outline":"#926f6b","on-error":"#ffffff","on-secondary":"#ffffff","surface-container-lowest":"#ffffff","surface-container-highest":"#e5e2dc","secondary-container":"#e5e2e3","on-surface-variant":"#5d3f3c","inverse-on-surface":"#f3f0ea","background":"#fcf9f3","primary-container":"#d4141c","inverse-surface":"#31312d","secondary-fixed":"#e5e2e3","inverse-primary":"#ffb4ab","tertiary":"#005493","on-secondary-fixed":"#1c1b1c","on-tertiary-container":"#e2edff","primary":"#aa000f","surface-container-low":"#f6f3ed","on-background":"#1c1c18","error-container":"#ffdad6","tertiary-fixed-dim":"#a0c9ff","on-error-container":"#93000a","on-tertiary-fixed":"#001c37","on-tertiary":"#ffffff","error":"#ba1a1a","surface":"#fcf9f3","surface-tint":"#c00013","secondary-fixed-dim":"#c8c6c7","tertiary-fixed":"#d2e4ff","tertiary-container":"#006dbb","surface-bright":"#fcf9f3","secondary":"#5f5e5f","on-primary-container":"#ffe7e4","on-secondary-fixed-variant":"#474647","primary-fixed-dim":"#ffb4ab","on-secondary-container":"#656465","surface-container-high":"#ebe8e2","on-primary":"#ffffff","surface-container":"#f0eee8","surface-variant":"#e5e2dc","on-primary-fixed-variant":"#93000b","on-primary-fixed":"#410002","on-tertiary-fixed-variant":"#00487f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","space-sm":"0.5rem","space-xl":"2.5rem","space-xs":"0.25rem","space-md":"1rem","space-lg":"1.5rem","gutter":"1.5rem"},"fontFamily":{"display-lg-mobile":["Archivo"],"headline-sm":["Archivo"],"label-sm":["IBM Plex Mono"],"label-lg":["IBM Plex Mono"],"body-sm":["IBM Plex Sans"],"headline-lg":["Archivo"],"headline-md":["Archivo"],"display-lg":["Archivo"],"body-lg":["IBM Plex Sans"],"headline-lg-mobile":["Archivo"],"body-md":["IBM Plex Sans"],"label-md":["IBM Plex Mono"]},"fontSize":{"display-lg-mobile":["40px",{"lineHeight":"0.95","letterSpacing":"-0.02em","fontWeight":"900"}],"headline-sm":["20px",{"lineHeight":"1.1","letterSpacing":"0em","fontWeight":"800"}],"label-sm":["10px",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"500"}],"label-lg":["13px",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"1.45","fontWeight":"500"}],"headline-lg":["44px",{"lineHeight":"0.96","letterSpacing":"-0.01em","fontWeight":"800"}],"headline-md":["28px",{"lineHeight":"1.05","letterSpacing":"0em","fontWeight":"800"}],"display-lg":["64px",{"lineHeight":"0.92","letterSpacing":"-0.02em","fontWeight":"900"}],"body-lg":["18px",{"lineHeight":"1.55","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"1.0","letterSpacing":"-0.01em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"1.5","fontWeight":"400"}],"label-md":["11px",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"500"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-on-surface text-inverse-on-surface border-b border-secondary/40"><div class="h-[76px] max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm shrink-0"><img alt="Kmaal Moters Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLq7_4etXS-gZOBS20M_ln5Fq0xO09dTI0hF4Bg88g_gT4Qx7klM7ULJcXHsdW4_xjIzZwrU5zIiwgAjVasxvIlFPVTU4LdXCfKc5hEkwC2W6IYmyk0A4zPRPD4Jhl3y8CtNbCf02yg_sh8Wvf5dxU1ZYqGNj2rJAjsDR1prkAVBMnol65zZc8wNAVO2nangQHOWmyrx6HT4QYUeJktMZFDSmo419SSUkmgPkanpc"/><span class="font-headline-sm text-headline-sm uppercase tracking-tight text-inverse-on-surface">Kmaal Moters</span></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="border-b-2 border-primary-container text-inverse-on-surface"><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="home" href="#">HOME</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="our-cars" href="#">CARS</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="gallery" href="#">GALLERY</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="services" href="#">SERVICES</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="about-us" href="#">ABOUT</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="contact-us" href="#">CONTACT</a></nav><div class="flex items-center gap-space-md shrink-0"><span class="hidden sm:inline-block font-label-lg text-label-lg text-inverse-on-surface">0300-0401681</span><a class="bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary px-space-md py-space-sm rounded font-label-lg text-label-lg uppercase transition-colors" data-path="contact-us" href="#">VISIT SHOWROOM</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-[76px] bg-background"><div class="flex flex-col w-full">
+<!-- Top Editorial Header & Ledger Title Banner -->
+<section class="w-full bg-surface-container-low border-b border-surface-dim">
+<div class="max-w-7xl mx-auto px-margin py-space-xl">
+<!-- Ledger Metadata Strip -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 bg-primary-container inline-block"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface">INVENTORY LEDGER · DASKA YARD</span>
+</div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">
+          REGISTRY VERIFIED: <span class="text-on-surface font-semibold">2025-05-18 // LIVE FEED</span>
+</div>
+</div>
+<!-- Main Display Title -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<h1 class="font-display-lg text-display-lg uppercase tracking-tighter text-on-surface italic">
+            OUR CARS
+          </h1>
+<p class="font-body-md text-body-md text-secondary mt-space-xs max-w-xl">
+            Showroom listings. Call for current availability and price. Genuine vehicle files, verifiable mileage, and physical yard inspection at Circular Road, Daska.
+          </p>
+</div>
+<!-- Quick Dial Status Box -->
+<div class="bg-surface-container-lowest p-space-md border border-surface-dim flex items-center gap-space-md shrink-0">
+<div class="w-10 h-10 bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+</div>
+<div>
+<div class="font-label-sm text-label-sm text-secondary uppercase">DIRECT DESK INQUIRY</div>
+<a class="font-headline-sm text-headline-sm text-on-surface hover:text-primary transition-colors" href="tel:03000401681">0300-0401681</a>
+</div>
+</div>
+</div>
+<!-- Signature Double Rule Divider -->
+<div class="w-full mt-space-lg">
+<div class="h-[2px] w-full bg-primary-container"></div>
+<div class="h-[4px] w-full bg-on-surface mt-[3px]"></div>
+</div>
+</div>
+</section>
+<!-- Sticky Utilitarian Filter Bar -->
+<section class="sticky top-[76px] z-40 w-full bg-surface-container-lowest/95 backdrop-blur border-b border-surface-dim shadow-sm">
+<div class="max-w-7xl mx-auto px-margin py-space-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md">
+<!-- Status Filter Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 md:pb-0" id="filter-status-chips">
+<button class="filter-chip active-chip px-space-md py-1.5 text-label-sm font-label-sm uppercase bg-on-surface text-inverse-on-surface border border-on-surface transition-all" data-filter="all" type="button">
+          ALL
+        </button>
+<button class="filter-chip px-space-md py-1.5 text-label-sm font-label-sm uppercase bg-surface-container text-on-surface border border-surface-dim hover:bg-surface-dim transition-all" data-filter="new" type="button">
+          NEW
+        </button>
+<button class="filter-chip px-space-md py-1.5 text-label-sm font-label-sm uppercase bg-surface-container text-on-surface border border-surface-dim hover:bg-surface-dim transition-all" data-filter="used" type="button">
+          USED
+        </button>
+</div>
+<!-- Search & Make Filter -->
+<div class="flex flex-1 max-w-2xl items-center gap-space-sm">
+<!-- Make Selector -->
+<div class="relative min-w-[140px]">
+<select class="w-full bg-surface-container-low border border-surface-dim font-label-sm text-label-sm uppercase py-2 px-space-sm text-on-surface rounded-none appearance-none focus:border-on-surface focus:outline-none" id="make-select">
+<option value="all">ALL MAKES</option>
+<option value="toyota">TOYOTA</option>
+<option value="honda">HONDA</option>
+<option value="suzuki">SUZUKI</option>
+<option value="kia">KIA</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2.5 text-[16px] pointer-events-none text-secondary">expand_more</span>
+</div>
+<!-- Search Input -->
+<div class="relative flex-1">
+<input class="w-full bg-surface-container-low border border-surface-dim font-label-sm text-label-sm py-2 pl-9 pr-space-sm text-on-surface placeholder:text-secondary rounded-none focus:border-on-surface focus:outline-none uppercase" id="search-input" placeholder="SEARCH LISTINGS (ALTIS, CIVIC, ALTO...)" type="text"/>
+<span class="material-symbols-outlined absolute left-2.5 top-2 text-[18px] text-secondary">search</span>
+</div>
+</div>
+<!-- Live Count Display -->
+<div class="hidden lg:flex items-center gap-2 border-l border-surface-dim pl-space-md">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface font-semibold tracking-wider" id="inventory-counter">04 LISTINGS AVAILABLE</span>
+</div>
+</div>
+</section>
+<!-- Inventory Grid Section -->
+<section class="w-full py-space-xl bg-background">
+<div class="max-w-7xl mx-auto px-margin">
+<!-- Empty State Card (Hidden by default) -->
+<div class="hidden w-full bg-surface-container-low border border-surface-dim p-space-xl text-center my-space-lg" id="empty-state">
+<span class="material-symbols-outlined text-[48px] text-primary-container mb-space-sm">search_off</span>
+<h3 class="font-headline-md text-headline-md uppercase italic text-on-surface mb-space-xs">NO LISTINGS MATCH YOUR CRITERIA</h3>
+<p class="font-body-md text-body-md text-secondary max-w-lg mx-auto mb-space-md">
+          No listings match. Call us directly at 0300-0401681, we may have it arriving soon or available in our private off-market registry.
+        </p>
+<div class="flex justify-center gap-space-sm">
+<button class="px-space-md py-space-sm bg-on-surface text-inverse-on-surface font-label-sm text-label-sm uppercase" id="reset-filters-btn" type="button">RESET FILTERS</button>
+<a class="px-space-md py-space-sm bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase hover:bg-primary transition-colors" href="tel:03000401681">CALL SHOWROOM</a>
+</div>
+</div>
+<!-- Car Grid Container -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="car-grid">
+<!-- Vehicle Card 01: Toyota Corolla Altis -->
+<article class="car-card flex flex-col bg-surface-container-lowest border border-surface-dim group hover:border-on-surface transition-colors" data-make="toyota" data-name="2019 toyota corolla altis 1.8" data-status="used">
+<!-- Card Header / Plate Tags -->
+<div class="flex items-center justify-between px-space-md py-2 border-b border-surface-dim bg-surface-container-low">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface font-semibold">LISTING #01</span>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 border border-surface-dim text-secondary font-label-sm text-[10px] uppercase bg-surface-container-lowest">VERIFIED FILE</span>
+<span class="px-2 py-0.5 bg-surface-dim text-on-surface font-label-sm text-[10px] uppercase font-bold">USED</span>
+</div>
+</div>
+<!-- Image Stage -->
+<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-dim">
+<img alt="2019 Toyota Corolla Altis 1.8" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhXXHf2mcwyrx79RV-_atCqP667dYkL2Z1NzcHdn5h8opBgosrTYZUb6CRsLMdg_96sCoYaUtZC1caSvXJS1SbodeM1OUd0Ufj6j6Bdy3ytViL2G8T-vGDb5c5Td15sHHLefjC_UlgLNTrH6VTp9rGTldgIYXdY5fAPxgc44Uhx0mG5IsTATkYEgGZkK0puaZ4Bi0Z-qjFGtd54Saj2Agbsi7sX23TNpzRmiJ39to"/>
+<div class="absolute bottom-2 left-2 bg-on-surface/90 text-inverse-on-surface font-label-sm text-[10px] uppercase px-1.5 py-0.5">
+              INSPECTION RATING 9.4/10
+            </div>
+</div>
+<!-- Title & Make -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">TOYOTA MOTORS · SEDAN</div>
+<h2 class="font-headline-sm text-headline-sm uppercase text-on-surface italic mt-0.5">
+                2019 Toyota Corolla Altis 1.8
+              </h2>
+<!-- Spec Ledger Matrix -->
+<div class="mt-space-md border-t border-surface-dim">
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">YEAR / MODEL</span>
+<span class="text-on-surface uppercase font-medium">2019 / ALTIS CRUSETEM</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">ENGINE / TRANSMISSION</span>
+<span class="text-on-surface uppercase font-medium">1.8L · AUTOMATIC</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">FUEL / ODOMETER</span>
+<span class="text-on-surface uppercase font-medium">PETROL · 42,000 KM</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">REGISTRATION</span>
+<span class="text-on-surface uppercase font-medium">LAHORE (GENUINE BOOK)</span>
+</div>
+</div>
+</div>
+<!-- Price & Call to Action -->
+<div class="pt-space-md mt-space-sm border-t border-surface-dim flex items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-[10px] uppercase text-secondary block">ASKING VALUATION</span>
+<span class="font-headline-sm text-headline-sm text-primary-container uppercase font-extrabold tracking-tight">CALL FOR PRICE</span>
+</div>
+<button class="px-space-md py-2.5 bg-on-surface hover:bg-primary-container text-inverse-on-surface font-label-sm text-label-sm uppercase transition-colors shrink-0 flex items-center gap-1" onclick="openCarModal('2019 Toyota Corolla Altis 1.8', 'USED', '42,000 KM', '1798 CC Dual VVT-i', 'Automatic (CVT-i)', 'Super White', 'Original Lahore Plates &amp; Return File', '42,000 Verified Kilometers', 'https://lh3.googleusercontent.com/aida-public/AB6AXuAhXXHf2mcwyrx79RV-_atCqP667dYkL2Z1NzcHdn5h8opBgosrTYZUb6CRsLMdg_96sCoYaUtZC1caSvXJS1SbodeM1OUd0Ufj6j6Bdy3ytViL2G8T-vGDb5c5Td15sHHLefjC_UlgLNTrH6VTp9rGTldgIYXdY5fAPxgc44Uhx0mG5IsTATkYEgGZkK0puaZ4Bi0Z-qjFGtd54Saj2Agbsi7sX23TNpzRmiJ39to')" type="button">
+                VIEW DETAILS <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Vehicle Card 02: Honda Civic Oriel -->
+<article class="car-card flex flex-col bg-surface-container-lowest border border-surface-dim group hover:border-on-surface transition-colors" data-make="honda" data-name="2021 honda civic oriel 1.8" data-status="used">
+<!-- Card Header / Plate Tags -->
+<div class="flex items-center justify-between px-space-md py-2 border-b border-surface-dim bg-surface-container-low">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface font-semibold">LISTING #02</span>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 border border-surface-dim text-secondary font-label-sm text-[10px] uppercase bg-surface-container-lowest">FIRST OWNER</span>
+<span class="px-2 py-0.5 bg-surface-dim text-on-surface font-label-sm text-[10px] uppercase font-bold">USED</span>
+</div>
+</div>
+<!-- Image Stage -->
+<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-dim">
+<img alt="2021 Honda Civic Oriel 1.8" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuHA2pgrzG8l3ixl353kno8iu5mzivLe20VAmhuQ1oFKp6EPO57ev8UmplnrLMoIpK20n2ZzhLNIZNzw9Sq_fXHeBgfUxZRbptrY47RRndmjNH-GLGjG0E1-yE6psW65KJgeMMbfeJiC--xdZocieo0OrPCT62LUO62hQO16fVLwQOUU6ChckKcpqdYnQw4c0KkaXViBqJOir52XaMWbQFBzvOK__5a-yTmiifYhQ"/>
+<div class="absolute bottom-2 left-2 bg-on-surface/90 text-inverse-on-surface font-label-sm text-[10px] uppercase px-1.5 py-0.5">
+              SUNROOF · MINT CHASSIS
+            </div>
+</div>
+<!-- Title & Make -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">HONDA ATLAS · EXECUTIVE</div>
+<h2 class="font-headline-sm text-headline-sm uppercase text-on-surface italic mt-0.5">
+                2021 Honda Civic Oriel 1.8
+              </h2>
+<!-- Spec Ledger Matrix -->
+<div class="mt-space-md border-t border-surface-dim">
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">YEAR / MODEL</span>
+<span class="text-on-surface uppercase font-medium">2021 / ORIEL GRADE</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">ENGINE / TRANSMISSION</span>
+<span class="text-on-surface uppercase font-medium">1.8L i-VTEC · AUTOMATIC</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">FUEL / ODOMETER</span>
+<span class="text-on-surface uppercase font-medium">PETROL · 28,500 KM</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">REGISTRATION</span>
+<span class="text-on-surface uppercase font-medium">ISLAMABAD (CLEAN TOKEN)</span>
+</div>
+</div>
+</div>
+<!-- Price & Call to Action -->
+<div class="pt-space-md mt-space-sm border-t border-surface-dim flex items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-[10px] uppercase text-secondary block">ASKING VALUATION</span>
+<span class="font-headline-sm text-headline-sm text-primary-container uppercase font-extrabold tracking-tight">CALL FOR PRICE</span>
+</div>
+<button class="px-space-md py-2.5 bg-on-surface hover:bg-primary-container text-inverse-on-surface font-label-sm text-label-sm uppercase transition-colors shrink-0 flex items-center gap-1" onclick="openCarModal('2021 Honda Civic Oriel 1.8', 'USED', '28,500 KM', '1799 CC i-VTEC', 'Automatic (CVT)', 'Crystal Black Pearl', 'Islamabad Registered (Complete File)', '28,500 Km Verified Dealership Record', 'https://lh3.googleusercontent.com/aida-public/AB6AXuCuHA2pgrzG8l3ixl353kno8iu5mzivLe20VAmhuQ1oFKp6EPO57ev8UmplnrLMoIpK20n2ZzhLNIZNzw9Sq_fXHeBgfUxZRbptrY47RRndmjNH-GLGjG0E1-yE6psW65KJgeMMbfeJiC--xdZocieo0OrPCT62LUO62hQO16fVLwQOUU6ChckKcpqdYnQw4c0KkaXViBqJOir52XaMWbQFBzvOK__5a-yTmiifYhQ')" type="button">
+                VIEW DETAILS <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Vehicle Card 03: Suzuki Alto VXR -->
+<article class="car-card flex flex-col bg-surface-container-lowest border border-surface-dim group hover:border-on-surface transition-colors" data-make="suzuki" data-name="2024 suzuki alto vxr" data-status="new">
+<!-- Card Header / Plate Tags -->
+<div class="flex items-center justify-between px-space-md py-2 border-b border-surface-dim bg-surface-container-low">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface font-semibold">LISTING #03</span>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 border border-primary-container text-primary-container font-label-sm text-[10px] uppercase bg-surface-container-lowest font-bold">READY INVOICE</span>
+<span class="px-2 py-0.5 bg-primary-container text-on-primary-container font-label-sm text-[10px] uppercase font-bold">NEW</span>
+</div>
+</div>
+<!-- Image Stage -->
+<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-dim">
+<img alt="2024 Suzuki Alto VXR" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo8WyuFoy9cZEEQO06hQbrjNMtSg2dgE_AIRWTsYaFyLJVqR72XDFiXxILHSBXd0FvY2WHDXdbt6JGbZ0RvKNhNZvOxNTFzSn8nzIDwFhasQ9JB2EFoGtoKP2fuxcXyoOdK9K_99Hrr6FDXnJCe9aD-UnI1DcJorW8rMs6BIv-1uoBzqzrwxb6VsQROrREZOzwBKYZOzfoSFcR-eiChuOlf8tgE7ofHYMjVhFC6Yk"/>
+<div class="absolute bottom-2 left-2 bg-on-surface/90 text-inverse-on-surface font-label-sm text-[10px] uppercase px-1.5 py-0.5">
+              SHOWROOM MILEAGE 1,200 KM
+            </div>
+</div>
+<!-- Title & Make -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">PAK SUZUKI · CITY COMPACT</div>
+<h2 class="font-headline-sm text-headline-sm uppercase text-on-surface italic mt-0.5">
+                2024 Suzuki Alto VXR
+              </h2>
+<!-- Spec Ledger Matrix -->
+<div class="mt-space-md border-t border-surface-dim">
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">YEAR / MODEL</span>
+<span class="text-on-surface uppercase font-medium">2024 / VXR PACK</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">ENGINE / TRANSMISSION</span>
+<span class="text-on-surface uppercase font-medium">660 CC · AGS AUTO</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">FUEL / ODOMETER</span>
+<span class="text-on-surface uppercase font-medium">PETROL · 1,200 KM</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">REGISTRATION</span>
+<span class="text-on-surface uppercase font-medium">UNREGISTERED (INVOICE READY)</span>
+</div>
+</div>
+</div>
+<!-- Price & Call to Action -->
+<div class="pt-space-md mt-space-sm border-t border-surface-dim flex items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-[10px] uppercase text-secondary block">ASKING VALUATION</span>
+<span class="font-headline-sm text-headline-sm text-primary-container uppercase font-extrabold tracking-tight">CALL FOR PRICE</span>
+</div>
+<button class="px-space-md py-2.5 bg-on-surface hover:bg-primary-container text-inverse-on-surface font-label-sm text-label-sm uppercase transition-colors shrink-0 flex items-center gap-1" onclick="openCarModal('2024 Suzuki Alto VXR', 'NEW', '1,200 KM', '658 CC R06A', 'AGS Automatic', 'Silky Silver Metallic', 'Fresh Factory Invoice (Direct Registration)', '1,200 Delivery Km only', 'https://lh3.googleusercontent.com/aida-public/AB6AXuDo8WyuFoy9cZEEQO06hQbrjNMtSg2dgE_AIRWTsYaFyLJVqR72XDFiXxILHSBXd0FvY2WHDXdbt6JGbZ0RvKNhNZvOxNTFzSn8nzIDwFhasQ9JB2EFoGtoKP2fuxcXyoOdK9K_99Hrr6FDXnJCe9aD-UnI1DcJorW8rMs6BIv-1uoBzqzrwxb6VsQROrREZOzwBKYZOzfoSFcR-eiChuOlf8tgE7ofHYMjVhFC6Yk')" type="button">
+                VIEW DETAILS <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Vehicle Card 04: KIA Sportage FWD -->
+<article class="car-card flex flex-col bg-surface-container-lowest border border-surface-dim group hover:border-on-surface transition-colors" data-make="kia" data-name="2020 kia sportage fwd awd" data-status="used">
+<!-- Card Header / Plate Tags -->
+<div class="flex items-center justify-between px-space-md py-2 border-b border-surface-dim bg-surface-container-low">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface font-semibold">LISTING #04</span>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 border border-surface-dim text-secondary font-label-sm text-[10px] uppercase bg-surface-container-lowest">DEALERSHIP SERVICE</span>
+<span class="px-2 py-0.5 bg-surface-dim text-on-surface font-label-sm text-[10px] uppercase font-bold">USED</span>
+</div>
+</div>
+<!-- Image Stage -->
+<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-dim">
+<img alt="2020 Kia Sportage FWD" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp0U-1TG8ALdfvwm9E9jtLTlHiFsgOJ7fgFukd02RDTZDhvxXKVlvZPF9OURh76NiTZbctQIPrQJlqFoDsd5tiAIDqhGFHM2axJceVeo3Cz2xxZyJd72D4df0o-rsnDPPDwT5H0plYi4I7u8DAzdRTVm7NreOVDodPbd5aoKe1nYo8rejDHK6n8bAVS-1mJxYN8zQOAmDOaFb4M9i5UPNi_t5t6iDdzmhbRiKY6hY"/>
+<div class="absolute bottom-2 left-2 bg-on-surface/90 text-inverse-on-surface font-label-sm text-[10px] uppercase px-1.5 py-0.5">
+              PANORAMIC ROOF · LEATHER
+            </div>
+</div>
+<!-- Title & Make -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">LUCKY MOTORS · CROSSOVER</div>
+<h2 class="font-headline-sm text-headline-sm uppercase text-on-surface italic mt-0.5">
+                2020 Kia Sportage FWD
+              </h2>
+<!-- Spec Ledger Matrix -->
+<div class="mt-space-md border-t border-surface-dim">
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">YEAR / MODEL</span>
+<span class="text-on-surface uppercase font-medium">2020 / 2.0 ALPHA-FWD</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">ENGINE / TRANSMISSION</span>
+<span class="text-on-surface uppercase font-medium">2.0L MPI · 6-SPEED AUTO</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">FUEL / ODOMETER</span>
+<span class="text-on-surface uppercase font-medium">PETROL · 51,000 KM</span>
+</div>
+<div class="flex justify-between py-1.5 border-b border-surface-dim text-label-sm font-label-sm">
+<span class="text-secondary uppercase">REGISTRATION</span>
+<span class="text-on-surface uppercase font-medium">SIALKOT (LOCAL DISTRICT)</span>
+</div>
+</div>
+</div>
+<!-- Price & Call to Action -->
+<div class="pt-space-md mt-space-sm border-t border-surface-dim flex items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-[10px] uppercase text-secondary block">ASKING VALUATION</span>
+<span class="font-headline-sm text-headline-sm text-primary-container uppercase font-extrabold tracking-tight">CALL FOR PRICE</span>
+</div>
+<button class="px-space-md py-2.5 bg-on-surface hover:bg-primary-container text-inverse-on-surface font-label-sm text-label-sm uppercase transition-colors shrink-0 flex items-center gap-1" onclick="openCarModal('2020 Kia Sportage FWD', 'USED', '51,000 KM', '1999 CC Nu MPI', '6-Speed Sportsmatic', 'Steel Gray Metallic', 'Sialkot Local Registered (1st Owner)', '51,000 Certified KM With Logbook', 'https://lh3.googleusercontent.com/aida-public/AB6AXuDp0U-1TG8ALdfvwm9E9jtLTlHiFsgOJ7fgFukd02RDTZDhvxXKVlvZPF9OURh76NiTZbctQIPrQJlqFoDsd5tiAIDqhGFHM2axJceVeo3Cz2xxZyJd72D4df0o-rsnDPPDwT5H0plYi4I7u8DAzdRTVm7NreOVDodPbd5aoKe1nYo8rejDHK6n8bAVS-1mJxYN8zQOAmDOaFb4M9i5UPNi_t5t6iDdzmhbRiKY6hY')" type="button">
+                VIEW DETAILS <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Physical Showroom Transparency Banner -->
+<section class="w-full bg-surface-container border-t border-surface-dim py-space-xl">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="p-space-md bg-surface-container-lowest border border-surface-dim">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">verified</span>
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface">DOCUMENT INTEGRITY</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            No duplicate excise books or tampered files. Every vehicle carries complete tax challans, computerized registration, and original return file on desk.
+          </p>
+</div>
+<div class="p-space-md bg-surface-container-lowest border border-surface-dim">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">speed</span>
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface">ODOMETER CERTIFICATION</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            Strict refusal of rolled-back clusters. We cross-verify dealership inspection sheets and service invoices before admitting inventory to our Daska yard.
+          </p>
+</div>
+<div class="p-space-md bg-surface-container-lowest border border-surface-dim">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">handshake</span>
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface">ON-SITE DEALERSHIP</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            Visit Jinah Chowk, Circular Road, Daska for ramp inspections with your trusted denter or mechanic prior to token payment.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Car Detail Lightbox Modal -->
+<div class="fixed inset-0 z-50 hidden bg-on-surface/80 backdrop-blur-sm items-center justify-center p-margin" id="car-modal">
+<div class="relative w-full max-w-4xl bg-surface-container-lowest border border-on-surface shadow-2xl max-h-[90vh] overflow-y-auto">
+<!-- Modal Header / Bar -->
+<div class="flex items-center justify-between px-space-md py-3 bg-on-surface text-inverse-on-surface border-b border-surface-dim">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-primary-container inline-block"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">OFFICIAL SPECIFICATION SHEET // KMAAL MOTERS DASKA</span>
+</div>
+<button class="text-inverse-on-surface hover:text-primary-fixed transition-colors flex items-center gap-1 font-label-sm text-label-sm uppercase" onclick="closeCarModal()" type="button">
+          CLOSE [ESC] <span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="p-space-lg grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Visual & Fast Action Column -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="relative aspect-[16/10] w-full bg-surface-dim overflow-hidden border border-surface-dim">
+<img alt="Vehicle Preview" class="w-full h-full object-cover" id="modal-img" src=""/>
+<div class="absolute top-2 right-2 bg-on-surface text-inverse-on-surface font-label-sm text-[10px] uppercase px-2 py-0.5" id="modal-badge">
+              USED
+            </div>
+</div>
+<!-- Contact / Dispatch Panel -->
+<div class="bg-surface-container-low p-space-md border border-surface-dim">
+<div class="font-label-sm text-label-sm uppercase text-secondary mb-1">INVENTORY LOCATION</div>
+<div class="font-body-md text-body-md text-on-surface font-semibold mb-space-sm">
+              Kmaal Moters, Jinah Chowk, Circular Road, Daska, Distt. Sialkot
+            </div>
+<div class="flex flex-col gap-space-xs">
+<!-- WhatsApp Quick Inquire -->
+<a class="w-full bg-[#25D366] hover:bg-[#1EBE5D] text-white py-2.5 px-space-md font-label-sm text-label-sm uppercase text-center flex items-center justify-center gap-2 transition-colors" href="#" id="modal-whatsapp-btn" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+                WHATSAPP ABOUT THIS CAR
+              </a>
+<!-- Showroom Direct Phone -->
+<a class="w-full bg-primary-container hover:bg-primary text-on-primary-container py-2.5 px-space-md font-label-sm text-label-sm uppercase text-center flex items-center justify-center gap-2 transition-colors" href="tel:03000401681">
+<span class="material-symbols-outlined text-[18px]">call</span>
+                CALL SHOWROOM: 0300-0401681
+              </a>
+</div>
+<div class="font-label-sm text-[10px] text-secondary text-center uppercase mt-space-xs">
+              VERIFIABLE CHASSIS NUMBER UPON SHOWROOM VISIT
+            </div>
+</div>
+</div>
+<!-- Spec Ledger Column -->
+<div class="lg:col-span-6 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm text-secondary uppercase">AUTHENTICATED LEDGER ENTRY</div>
+<h3 class="font-headline-md text-headline-md uppercase italic text-on-surface mt-1" id="modal-title">
+              Vehicle Title
+            </h3>
+<!-- Double hairline rule -->
+<div class="my-space-md">
+<div class="h-[2px] w-full bg-primary-container"></div>
+<div class="h-[3px] w-full bg-on-surface mt-[2px]"></div>
+</div>
+<!-- Exhaustive Ledger Table -->
+<div class="space-y-0 text-label-sm font-label-sm">
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">CONDITION STATUS</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-status">USED</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">CERTIFIED MILEAGE</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-mileage">0 KM</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">DISPLACEMENT / ENGINE</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-engine">-</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">TRANSMISSION TYPE</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-trans">-</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">EXTERIOR PAINT GRADE</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-color">-</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">EXCISE / FILE STATUS</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-file">-</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-dim">
+<span class="text-secondary uppercase">ODOMETER AUDIT</span>
+<span class="text-on-surface font-semibold uppercase" id="modal-audit">-</span>
+</div>
+</div>
+</div>
+<!-- Bottom Price callout in modal -->
+<div class="mt-space-md pt-space-md border-t border-surface-dim flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-secondary uppercase block">PRICE GUIDELINE</span>
+<span class="font-headline-sm text-headline-sm text-primary-container uppercase font-extrabold">CALL FOR CURRENT PRICE</span>
+</div>
+<span class="font-label-sm text-[10px] text-secondary uppercase">TRUTH IS OUR WORTH</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Filtering & Lightbox Interactions -->
+<script>
+    (function initInventoryPage() {
+      const searchInput = document.getElementById('search-input');
+      const makeSelect = document.getElementById('make-select');
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const carCards = document.querySelectorAll('.car-card');
+      const emptyState = document.getElementById('empty-state');
+      const counterEl = document.getElementById('inventory-counter');
+      const resetBtn = document.getElementById('reset-filters-btn');
+
+      let currentStatus = 'all';
+      let currentMake = 'all';
+      let currentQuery = '';
+
+      function applyFilters() {
+        let visibleCount = 0;
+
+        carCards.forEach(card => {
+          const cardMake = card.getAttribute('data-make');
+          const cardStatus = card.getAttribute('data-status');
+          const cardName = card.getAttribute('data-name');
+
+          const matchesStatus = (currentStatus === 'all') || (cardStatus === currentStatus);
+          const matchesMake = (currentMake === 'all') || (cardMake === currentMake);
+          const matchesQuery = !currentQuery || cardName.includes(currentQuery.toLowerCase());
+
+          if (matchesStatus && matchesMake && matchesQuery) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+        } else {
+          emptyState.classList.add('hidden');
+        }
+
+        const paddedCount = visibleCount < 10 ? '0' + visibleCount : visibleCount;
+        counterEl.textContent = `${paddedCount} LISTINGS AVAILABLE`;
+      }
+
+      filterChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          filterChips.forEach(c => {
+            c.classList.remove('bg-on-surface', 'text-inverse-on-surface');
+            c.classList.add('bg-surface-container', 'text-on-surface');
+          });
+          chip.classList.add('bg-on-surface', 'text-inverse-on-surface');
+          chip.classList.remove('bg-surface-container', 'text-on-surface');
+          currentStatus = chip.getAttribute('data-filter');
+          applyFilters();
+        });
+      });
+
+      makeSelect.addEventListener('change', (e) => {
+        currentMake = e.target.value;
+        applyFilters();
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        currentQuery = e.target.value.trim();
+        applyFilters();
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          currentStatus = 'all';
+          currentMake = 'all';
+          currentQuery = '';
+          searchInput.value = '';
+          makeSelect.value = 'all';
+          filterChips.forEach(c => {
+            c.classList.remove('bg-on-surface', 'text-inverse-on-surface');
+            c.classList.add('bg-surface-container', 'text-on-surface');
+          });
+          const allChip = document.querySelector('[data-filter="all"]');
+          if (allChip) {
+            allChip.classList.add('bg-on-surface', 'text-inverse-on-surface');
+            allChip.classList.remove('bg-surface-container', 'text-on-surface');
+          }
+          applyFilters();
+        });
+      }
+    })();
+
+    // Lightbox modal operations
+    function openCarModal(title, status, mileage, engine, trans, color, file, audit, imgSrc) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-status').textContent = status;
+      document.getElementById('modal-badge').textContent = status;
+      document.getElementById('modal-mileage').textContent = mileage;
+      document.getElementById('modal-engine').textContent = engine;
+      document.getElementById('modal-trans').textContent = trans;
+      document.getElementById('modal-color').textContent = color;
+      document.getElementById('modal-file').textContent = file;
+      document.getElementById('modal-audit').textContent = audit;
+      document.getElementById('modal-img').src = imgSrc;
+
+      // Dynamic WhatsApp message link
+      const textParam = encodeURIComponent(`Assalam o Alaikum, I am inquiring about the ${title} (Condition: ${status}, Mileage: ${mileage}) listed at Kmaal Moters showroom.`);
+      document.getElementById('modal-whatsapp-btn').href = `https://wa.me/923000401681?text=${textParam}`;
+
+      const modal = document.getElementById('car-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCarModal() {
+      const modal = document.getElementById('car-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal on escape key
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeCarModal();
+      }
+    });
+
+    // Close modal when clicking outside box
+    document.getElementById('car-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'car-modal') {
+        closeCarModal();
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-on-surface text-inverse-on-surface"><div class="w-full"><div class="h-[2px] w-full bg-primary-container"></div><div class="h-[4px] w-full bg-inverse-surface mt-[3px]"></div></div><div class="max-w-7xl mx-auto px-margin py-space-xl grid grid-cols-1 md:grid-cols-3 gap-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-sm"><img alt="Kmaal Moters Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLq7_4etXS-gZOBS20M_ln5Fq0xO09dTI0hF4Bg88g_gT4Qx7klM7ULJcXHsdW4_xjIzZwrU5zIiwgAjVasxvIlFPVTU4LdXCfKc5hEkwC2W6IYmyk0A4zPRPD4Jhl3y8CtNbCf02yg_sh8Wvf5dxU1ZYqGNj2rJAjsDR1prkAVBMnol65zZc8wNAVO2nangQHOWmyrx6HT4QYUeJktMZFDSmo419SSUkmgPkanpc"/><span class="font-headline-sm text-headline-sm uppercase text-inverse-on-surface">Kmaal Moters</span></div><p class="font-body-sm text-body-sm text-secondary-fixed-dim">We deal in all types of new &amp; used cars.</p><p class="font-body-sm text-body-sm text-inverse-on-surface">Jinah Chowk, Circular Road, Daska, Distt. Sialkot</p><p class="font-label-lg text-label-lg text-inverse-on-surface">0300-0401681 / 0300-7747102</p></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase text-secondary-fixed-dim">NAVIGATION</span><div class="grid grid-cols-2 gap-space-sm"><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="home" href="#">HOME</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="our-cars" href="#">CARS</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="gallery" href="#">GALLERY</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="services" href="#">SERVICES</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="about-us" href="#">ABOUT</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="contact-us" href="#">CONTACT</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface transition-colors" href="#">PRIVACY</a></div></div><div class="flex flex-col items-start md:items-end justify-between gap-space-md"><div class="w-28 h-28 rounded-full border border-secondary flex items-center justify-center text-center p-space-sm"><span class="font-label-sm text-label-sm uppercase text-inverse-on-surface">KM · TRUTH IS OUR WORTH</span></div><a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg uppercase text-primary-fixed hover:text-inverse-on-surface transition-colors" data-path="contact-us" href="#"><span class="material-symbols-outlined text-[18px]">location_on</span>OPEN IN MAPS</a></div></div><div class="border-t border-secondary/40"><div class="max-w-7xl mx-auto px-margin py-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm"><span class="font-label-md text-label-md text-secondary-fixed-dim">© 2025 Kmaal Moters. All rights reserved.</span><span class="font-label-md text-label-md uppercase text-secondary-fixed-dim">DASKA · SIALKOT</span></div></div></footer></body></html>

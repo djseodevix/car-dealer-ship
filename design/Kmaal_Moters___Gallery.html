@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-dim":"#dcdad4","outline-variant":"#e7bdb8","on-surface":"#1c1c18","primary-fixed":"#ffdad6","outline":"#926f6b","on-error":"#ffffff","on-secondary":"#ffffff","surface-container-lowest":"#ffffff","surface-container-highest":"#e5e2dc","secondary-container":"#e5e2e3","on-surface-variant":"#5d3f3c","inverse-on-surface":"#f3f0ea","background":"#fcf9f3","primary-container":"#d4141c","inverse-surface":"#31312d","secondary-fixed":"#e5e2e3","inverse-primary":"#ffb4ab","tertiary":"#005493","on-secondary-fixed":"#1c1b1c","on-tertiary-container":"#e2edff","primary":"#aa000f","surface-container-low":"#f6f3ed","on-background":"#1c1c18","error-container":"#ffdad6","tertiary-fixed-dim":"#a0c9ff","on-error-container":"#93000a","on-tertiary-fixed":"#001c37","on-tertiary":"#ffffff","error":"#ba1a1a","surface":"#fcf9f3","surface-tint":"#c00013","secondary-fixed-dim":"#c8c6c7","tertiary-fixed":"#d2e4ff","tertiary-container":"#006dbb","surface-bright":"#fcf9f3","secondary":"#5f5e5f","on-primary-container":"#ffe7e4","on-secondary-fixed-variant":"#474647","primary-fixed-dim":"#ffb4ab","on-secondary-container":"#656465","surface-container-high":"#ebe8e2","on-primary":"#ffffff","surface-container":"#f0eee8","surface-variant":"#e5e2dc","on-primary-fixed-variant":"#93000b","on-primary-fixed":"#410002","on-tertiary-fixed-variant":"#00487f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","space-sm":"0.5rem","space-xl":"2.5rem","space-xs":"0.25rem","space-md":"1rem","space-lg":"1.5rem","gutter":"1.5rem"},"fontFamily":{"display-lg-mobile":["Archivo"],"headline-sm":["Archivo"],"label-sm":["IBM Plex Mono"],"label-lg":["IBM Plex Mono"],"body-sm":["IBM Plex Sans"],"headline-lg":["Archivo"],"headline-md":["Archivo"],"display-lg":["Archivo"],"body-lg":["IBM Plex Sans"],"headline-lg-mobile":["Archivo"],"body-md":["IBM Plex Sans"],"label-md":["IBM Plex Mono"]},"fontSize":{"display-lg-mobile":["40px",{"lineHeight":"0.95","letterSpacing":"-0.02em","fontWeight":"900"}],"headline-sm":["20px",{"lineHeight":"1.1","letterSpacing":"0em","fontWeight":"800"}],"label-sm":["10px",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"500"}],"label-lg":["13px",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"1.45","fontWeight":"500"}],"headline-lg":["44px",{"lineHeight":"0.96","letterSpacing":"-0.01em","fontWeight":"800"}],"headline-md":["28px",{"lineHeight":"1.05","letterSpacing":"0em","fontWeight":"800"}],"display-lg":["64px",{"lineHeight":"0.92","letterSpacing":"-0.02em","fontWeight":"900"}],"body-lg":["18px",{"lineHeight":"1.55","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"1.0","letterSpacing":"-0.01em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"1.5","fontWeight":"400"}],"label-md":["11px",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"500"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-on-surface text-inverse-on-surface border-b border-secondary/40"><div class="h-[76px] max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm shrink-0"><img alt="Kmaal Moters Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLq7_4etXS-gZOBS20M_ln5Fq0xO09dTI0hF4Bg88g_gT4Qx7klM7ULJcXHsdW4_xjIzZwrU5zIiwgAjVasxvIlFPVTU4LdXCfKc5hEkwC2W6IYmyk0A4zPRPD4Jhl3y8CtNbCf02yg_sh8Wvf5dxU1ZYqGNj2rJAjsDR1prkAVBMnol65zZc8wNAVO2nangQHOWmyrx6HT4QYUeJktMZFDSmo419SSUkmgPkanpc"/><span class="font-headline-sm text-headline-sm uppercase tracking-tight text-inverse-on-surface">Kmaal Moters</span></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="border-b-2 border-primary-container text-inverse-on-surface"><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="home" href="#">HOME</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="our-cars" href="#">CARS</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="gallery" href="#">GALLERY</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="services" href="#">SERVICES</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="about-us" href="#">ABOUT</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface hover:border-b-2 hover:border-primary-container py-1 transition-colors" data-path="contact-us" href="#">CONTACT</a></nav><div class="flex items-center gap-space-md shrink-0"><span class="hidden sm:inline-block font-label-lg text-label-lg text-inverse-on-surface">0300-0401681</span><a class="bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary px-space-md py-space-sm rounded font-label-lg text-label-lg uppercase transition-colors" data-path="contact-us" href="#">VISIT SHOWROOM</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-[76px] bg-background"><div class="flex flex-col w-full">
+<!-- Top Ledger Status Bar -->
+<div class="w-full bg-surface-container-high py-space-xs px-margin">
+<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-y-1">
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-secondary uppercase tracking-widest">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span>ARCHIVE REF: KM-DASKA-8.5</span>
+<span class="text-surface-dim">/</span>
+<span>UPDATED TODAY</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface uppercase">
+<span class="hidden sm:inline">COORDINATES: 32.3243° N, 74.3503° E</span>
+<span class="text-surface-dim hidden sm:inline">|</span>
+<span class="text-primary-container font-semibold">12 VERIFIED RECORDS AVAILABLE</span>
+</div>
+</div>
+</div>
+<!-- Hero Header Section -->
+<section class="max-w-7xl mx-auto px-margin pt-space-xl pb-space-lg w-full">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="space-y-space-sm max-w-3xl">
+<div class="inline-flex items-center gap-space-xs font-label-md text-label-md uppercase tracking-wider text-primary-container bg-surface-container px-space-sm py-1">
+<span class="material-symbols-outlined text-[14px]">photo_library</span>
+          VISUAL LEDGER • DASKA LOT
+        </div>
+<h1 class="font-display-lg text-display-lg uppercase tracking-tight text-on-surface">
+          SHOWROOM GALLERY
+        </h1>
+<p class="font-body-lg text-body-lg text-secondary">
+          Photographic record of vehicles, showroom floor, and customer handovers at Jinah Chowk, Daska.
+        </p>
+</div>
+<!-- Ledger Stats Block -->
+<div class="bg-surface-container-lowest p-space-md shadow-sm w-full lg:w-80 shrink-0">
+<div class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">FACILITY STATUS</div>
+<div class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">OPEN INSPECTION</div>
+<div class="mt-space-sm space-y-1 pt-space-xs">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">LOCATION</span>
+<span class="text-on-surface uppercase">Circular Rd, Daska</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">SHOWROOM SLOTS</span>
+<span class="text-primary-container font-semibold">18 VEHICLES</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">STOCK AUDIT</span>
+<span class="text-on-surface">100% INSPECTED</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Signature Double Rule (Red 2px over Primary Ink 4px) -->
+<div class="w-full mt-space-lg">
+<div class="h-[2px] w-full bg-primary-container"></div>
+<div class="h-[4px] w-full bg-inverse-surface mt-[3px]"></div>
+</div>
+</section>
+<!-- Filter & Controls Toolbar -->
+<section class="max-w-7xl mx-auto px-margin pb-space-lg w-full">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md bg-surface-container p-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs" id="filterContainer">
+<button class="gallery-filter-btn px-space-md py-space-sm font-label-lg text-label-lg uppercase transition-all bg-inverse-surface text-inverse-on-surface shadow-sm" data-category="all">
+          ALL (12)
+        </button>
+<button class="gallery-filter-btn px-space-md py-space-sm font-label-lg text-label-lg uppercase transition-all bg-surface-container-lowest text-on-surface hover:bg-surface-container-high" data-category="lot">
+          SHOWROOM LOT (4)
+        </button>
+<button class="gallery-filter-btn px-space-md py-space-sm font-label-lg text-label-lg uppercase transition-all bg-surface-container-lowest text-on-surface hover:bg-surface-container-high" data-category="sedans">
+          SEDANS &amp; HATCHBACKS (5)
+        </button>
+<button class="gallery-filter-btn px-space-md py-space-sm font-label-lg text-label-lg uppercase transition-all bg-surface-container-lowest text-on-surface hover:bg-surface-container-high" data-category="suvs">
+          SUVS (3)
+        </button>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-between sm:justify-end">
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-wider hidden md:inline">CLICK IMAGE TO EXPAND LEDGER</span>
+<button class="flex items-center gap-1 px-space-sm py-1 bg-surface-container-lowest text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-dim transition-colors" id="viewToggleBtn" title="Toggle detailed specification tags">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>TOGGLE METRICS</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Asymmetric Photo Ledger Mosaic -->
+<section class="max-w-7xl mx-auto px-margin pb-space-xl w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-md" id="galleryGrid">
+<!-- Item 1: Large Facility Showcase (Spans 8 cols on desktop) -->
+<div class="gallery-item lg:col-span-8 group relative bg-inverse-surface cursor-pointer overflow-hidden shadow-md flex flex-col justify-between" data-category="lot" data-condition="ACTIVE SHOWROOM" data-date="2025-01-14" data-lot="DASKA MAIN FORECOURT" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuPGOw6R96hig3tJxXDfyxlqecIVXXJXTR21uWdYY8oja1pkqfUCaB2Ruxi7mogGyOqHb_FKWRn_NeshQx8zirwC-sIr521uPV7s8Y1AT991nzIdu5gyZrNuGKfCatKfHJ_VkbXWaHxwQWaB1kIzRQkvMrbnY5wwVnOjNO3pAqFcvjmGxOZSDsekbS21teMPHhBaB42jPCvIqi1izYZdJnBV8333bCarDPwvNlJtc" data-tag="FACILITY • 01" data-title="SHOWROOM EXTERIOR &amp; LOT" data-vin="N/A • PHYSICAL PREMISES" onclick="openModal(this)">
+<div class="relative w-full h-[380px] lg:h-[440px] overflow-hidden bg-surface-dim">
+<img alt="Showroom exterior and vehicle lot at Jinah Chowk Daska" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuPGOw6R96hig3tJxXDfyxlqecIVXXJXTR21uWdYY8oja1pkqfUCaB2Ruxi7mogGyOqHb_FKWRn_NeshQx8zirwC-sIr521uPV7s8Y1AT991nzIdu5gyZrNuGKfCatKfHJ_VkbXWaHxwQWaB1kIzRQkvMrbnY5wwVnOjNO3pAqFcvjmGxOZSDsekbS21teMPHhBaB42jPCvIqi1izYZdJnBV8333bCarDPwvNlJtc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute top-space-sm left-space-sm flex items-center gap-space-xs">
+<span class="bg-primary-container text-on-primary-container px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              FACILITY • 01
+            </span>
+<span class="bg-on-surface/80 text-inverse-on-surface px-space-sm py-1 font-label-sm text-label-sm uppercase backdrop-blur-sm">
+              JINAH CHOWK, DASKA
+            </span>
+</div>
+<div class="absolute top-space-sm right-space-sm">
+<span class="material-symbols-outlined text-inverse-on-surface bg-on-surface/60 p-1 rounded-full text-[18px]">zoom_in</span>
+</div>
+<div class="absolute bottom-space-md left-space-md right-space-md text-inverse-on-surface">
+<div class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-widest">FLAGSHIP DEALERSHIP LOT</div>
+<h3 class="font-headline-md text-headline-md uppercase tracking-tight text-inverse-on-surface">MAIN FORECOURT DISPLAY • CIRCULAR ROAD</h3>
+<p class="font-body-sm text-body-sm text-secondary-fixed-dim line-clamp-1 mt-1">Multi-brand vehicle line featuring Toyota, Suzuki, FAW and Honda models ready for instant handover.</p>
+</div>
+</div>
+<div class="bg-surface-container-high px-space-md py-space-sm flex items-center justify-between text-on-surface font-label-sm text-label-sm uppercase">
+<span>CAPACITY: 18 VEHICLES</span>
+<span class="text-primary-container font-semibold">LIVE FORECOURT VIEW</span>
+</div>
+</div>
+<!-- Item 2: Toyota Corolla Altis 1.8 (Spans 4 cols on desktop) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="sedans" data-condition="UNREGISTERED • 10/10 MINT" data-date="2025-02-01" data-lot="BAY 02 • PAVED FORECOURT" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhXXHf2mcwyrx79RV-_atCqP667dYkL2Z1NzcHdn5h8opBgosrTYZUb6CRsLMdg_96sCoYaUtZC1caSvXJS1SbodeM1OUd0Ufj6j6Bdy3ytViL2G8T-vGDb5c5Td15sHHLefjC_UlgLNTrH6VTp9rGTldgIYXdY5fAPxgc44Uhx0mG5IsTATkYEgGZkK0puaZ4Bi0Z-qjFGtd54Saj2Agbsi7sX23TNpzRmiJ39to" data-tag="LOT • 02 • TOYOTA COROLLA" data-title="TOYOTA COROLLA 1.8 ALTIS" data-vin="ZRE210-9482103" onclick="openModal(this)">
+<div class="relative w-full h-[260px] lg:h-[300px] overflow-hidden bg-surface-dim">
+<img alt="Toyota Corolla 1.8 Altis parked on forecourt" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhXXHf2mcwyrx79RV-_atCqP667dYkL2Z1NzcHdn5h8opBgosrTYZUb6CRsLMdg_96sCoYaUtZC1caSvXJS1SbodeM1OUd0Ufj6j6Bdy3ytViL2G8T-vGDb5c5Td15sHHLefjC_UlgLNTrH6VTp9rGTldgIYXdY5fAPxgc44Uhx0mG5IsTATkYEgGZkK0puaZ4Bi0Z-qjFGtd54Saj2Agbsi7sX23TNpzRmiJ39to"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 02 • TOYOTA COROLLA
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-primary-container text-on-primary-container px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 7,450,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">SEDAN • 2024 SPEC</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">COROLLA 1.8 ALTIS GRANDE</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">TRANSMISSION</span>
+<span class="text-on-surface uppercase">CVT-i Automatic</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">MILEAGE</span>
+<span class="text-on-surface">0 KM (BRAND NEW)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 3: Honda Civic Black Sedan (Spans 4 cols on desktop) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="sedans" data-condition="PRISTINE • 100% GENUINE PAINT" data-date="2025-01-28" data-lot="SHOWROOM MAIN BAY" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuHA2pgrzG8l3ixl353kno8iu5mzivLe20VAmhuQ1oFKp6EPO57ev8UmplnrLMoIpK20n2ZzhLNIZNzw9Sq_fXHeBgfUxZRbptrY47RRndmjNH-GLGjG0E1-yE6psW65KJgeMMbfeJiC--xdZocieo0OrPCT62LUO62hQO16fVLwQOUU6ChckKcpqdYnQw4c0KkaXViBqJOir52XaMWbQFBzvOK__5a-yTmiifYhQ" data-tag="LOT • 03 • HONDA CIVIC" data-title="HONDA CIVIC RS TURBO" data-vin="FE1-8831920" onclick="openModal(this)">
+<div class="relative w-full h-[260px] overflow-hidden bg-surface-dim">
+<img alt="Black Honda Civic sedan in showroom" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuHA2pgrzG8l3ixl353kno8iu5mzivLe20VAmhuQ1oFKp6EPO57ev8UmplnrLMoIpK20n2ZzhLNIZNzw9Sq_fXHeBgfUxZRbptrY47RRndmjNH-GLGjG0E1-yE6psW65KJgeMMbfeJiC--xdZocieo0OrPCT62LUO62hQO16fVLwQOUU6ChckKcpqdYnQw4c0KkaXViBqJOir52XaMWbQFBzvOK__5a-yTmiifYhQ"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 03 • HONDA CIVIC
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-primary-container text-on-primary-container px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 8,900,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">SEDAN • CRYSTAL BLACK PEARL</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">CIVIC 1.5L RS TURBO</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">ENGINE</span>
+<span class="text-on-surface uppercase">1.5L VTEC Turbo</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">DELIVERY</span>
+<span class="text-primary-container font-semibold uppercase">READY TODAY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 4: Suzuki Alto City Car (Spans 4 cols on desktop) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="sedans" data-condition="FACTORY SEALED" data-date="2025-02-04" data-lot="LOT PERIMETER • BAY 06" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo8WyuFoy9cZEEQO06hQbrjNMtSg2dgE_AIRWTsYaFyLJVqR72XDFiXxILHSBXd0FvY2WHDXdbt6JGbZ0RvKNhNZvOxNTFzSn8nzIDwFhasQ9JB2EFoGtoKP2fuxcXyoOdK9K_99Hrr6FDXnJCe9aD-UnI1DcJorW8rMs6BIv-1uoBzqzrwxb6VsQROrREZOzwBKYZOzfoSFcR-eiChuOlf8tgE7ofHYMjVhFC6Yk" data-tag="LOT • 04 • SUZUKI ALTO" data-title="SUZUKI ALTO VXL AGS" data-vin="HA36S-449102" onclick="openModal(this)">
+<div class="relative w-full h-[260px] overflow-hidden bg-surface-dim">
+<img alt="Silver Suzuki Alto city car" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo8WyuFoy9cZEEQO06hQbrjNMtSg2dgE_AIRWTsYaFyLJVqR72XDFiXxILHSBXd0FvY2WHDXdbt6JGbZ0RvKNhNZvOxNTFzSn8nzIDwFhasQ9JB2EFoGtoKP2fuxcXyoOdK9K_99Hrr6FDXnJCe9aD-UnI1DcJorW8rMs6BIv-1uoBzqzrwxb6VsQROrREZOzwBKYZOzfoSFcR-eiChuOlf8tgE7ofHYMjVhFC6Yk"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 04 • SUZUKI ALTO
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-surface-container-highest text-on-surface px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 3,050,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">HATCHBACK • SILKY SILVER</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">SUZUKI ALTO 660CC VXL</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">FUEL ECONOMY</span>
+<span class="text-on-surface uppercase">22.0 KM/L AVG</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">WARRANTY</span>
+<span class="text-on-surface">3-YEAR FACTORY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 5: Kia Sportage SUV (Spans 4 cols on desktop) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="suvs" data-condition="VERIFIED USED • GRADE 4.5A" data-date="2025-01-20" data-lot="SOUTH SHOWROOM WING" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp0U-1TG8ALdfvwm9E9jtLTlHiFsgOJ7fgFukd02RDTZDhvxXKVlvZPF9OURh76NiTZbctQIPrQJlqFoDsd5tiAIDqhGFHM2axJceVeo3Cz2xxZyJd72D4df0o-rsnDPPDwT5H0plYi4I7u8DAzdRTVm7NreOVDodPbd5aoKe1nYo8rejDHK6n8bAVS-1mJxYN8zQOAmDOaFb4M9i5UPNi_t5t6iDdzmhbRiKY6hY" data-tag="LOT • 05 • KIA SPORTAGE" data-title="KIA SPORTAGE AWD" data-vin="NQ5-3001928" onclick="openModal(this)">
+<div class="relative w-full h-[260px] overflow-hidden bg-surface-dim">
+<img alt="Metallic grey Kia Sportage SUV" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp0U-1TG8ALdfvwm9E9jtLTlHiFsgOJ7fgFukd02RDTZDhvxXKVlvZPF9OURh76NiTZbctQIPrQJlqFoDsd5tiAIDqhGFHM2axJceVeo3Cz2xxZyJd72D4df0o-rsnDPPDwT5H0plYi4I7u8DAzdRTVm7NreOVDodPbd5aoKe1nYo8rejDHK6n8bAVS-1mJxYN8zQOAmDOaFb4M9i5UPNi_t5t6iDdzmhbRiKY6hY"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 05 • KIA SPORTAGE
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-primary-container text-on-primary-container px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 8,200,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">SUV • PANTHERA METAL</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">KIA SPORTAGE ALL-WHEEL DRIVE</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">DRIVETRAIN</span>
+<span class="text-on-surface uppercase">AWD DYNAMAX</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">ODOMETER</span>
+<span class="text-on-surface">14,200 KM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 6: Inspection Bay Close-Up (Col span 6) -->
+<div class="gallery-item lg:col-span-6 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="lot" data-condition="100% CLEAR AUDIT" data-date="2025-02-05" data-lot="MECHANICAL VERIFICATION BAY" data-src="placeholder" data-tag="AUDIT • 06 • POINT INSPECTION" data-title="DIAGNOSTIC ENGINE BAY CHECK" data-vin="N/A • SHOP PROCEDURE" onclick="openModal(this)">
+<div class="relative w-full h-[240px] overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Automotive technician using computerized diagnostic tools under the hood of a modern clean sedan engine in a brightly lit professional garage in Pakistan with precision gauges and inspection checklist clipboard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCWOESWTeDbn-eyAwedasQ6VHff-3aH3dCs6qHslw8RjNZNh0S5FT7hILkdksyyUN3LTTu5bquQ-y9f1hjgFmpnNvmbfMF_hyxm9rFQ62Edfy5iq00O71TRIWMzDZNkUtA-FDNQfDbUsKR9jWL9TH3OkGO5-GWhCrsBYs3uNcOagIO0E1HJybhIsdQUBekfBNONGIr3ENFYTniwqazor7xA7ZXnzjmwGUXA0E6d0g"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-on-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              AUDIT • 06 • POINT INSPECTION
+            </span>
+</div>
+<div class="absolute bottom-space-sm left-space-sm">
+<span class="bg-surface-container-high/90 text-on-surface px-space-sm py-0.5 font-label-sm text-label-sm uppercase backdrop-blur-sm">
+              COMPUTERIZED SCAN
+            </span>
+</div>
+</div>
+<div class="p-space-md">
+<div class="font-label-sm text-label-sm uppercase text-secondary">LEDGER COMPLIANCE</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">204-POINT MECHANICAL &amp; ELECTRICAL AUDIT</h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Every incoming vehicle passes digital ECU scanning, paint thickness gauge analysis, and frame integrity checks before display.</p>
+</div>
+</div>
+<!-- Item 7: Customer Handover Ceremony (Col span 6) -->
+<div class="gallery-item lg:col-span-6 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="lot" data-condition="TRANSFERRED • ON-ROAD" data-date="2025-02-03" data-lot="CUSTOMER LOUNGE • DASKA" data-src="placeholder" data-tag="DELIVERY • 07 • CUSTOMER KEY HANDOVER" data-title="CLIENT HANDOVER • TOYOTA YARIS" data-vin="NSP151-504921" onclick="openModal(this)">
+<div class="relative w-full h-[240px] overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Happy Pakistani family receiving ceremonial oversized car key from dealership manager in front of a brand new white sedan with celebratory red ribbon on the bonnet inside a clean showroom." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKoD1Cdr_mqI_0shrwkxV8wFgJR3Sg7ghma95jAwhHWK8J3-tVNOqxxz_0Dmk6V8_BKG9l4dGOoyv1b3bcH_MoVuxslRux_9f9ymPfAo7815q80OL9W7QmvAXK3HBZU94NQLIZ8tfMaAdkqha_dsCDN8BR71Q8fKV0JhcCXFwFKcS2Bu_-L1_0tBkmmrEWVufXQymCMjkMlCNpA9oRTXPsfiaZtwzkFkfu6clL5Uo"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-on-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              DELIVERY • 07 • CUSTOMER KEY HANDOVER
+            </span>
+</div>
+<div class="absolute bottom-space-sm left-space-sm">
+<span class="bg-primary-container text-on-primary px-space-sm py-0.5 font-label-sm text-label-sm uppercase">
+              SIALKOT REGISTERED
+            </span>
+</div>
+</div>
+<div class="p-space-md">
+<div class="font-label-sm text-label-sm uppercase text-secondary">CUSTOMER TRUST</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">DISPATCHED TO DASKA RESIDENT</h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Full registration transfer with computerized file, original smart card, and biometric stamp completed in under 4 hours.</p>
+</div>
+</div>
+<!-- Item 8: Toyota Fortuner 4x4 (SUV - Col span 4) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="suvs" data-condition="UNREGISTERED • 0 KM" data-date="2025-01-19" data-lot="VIP BAY • FORECOURT" data-src="placeholder" data-tag="LOT • 08 • TOYOTA FORTUNER" data-title="TOYOTA FORTUNER SIGMA 4" data-vin="GUN156-789012" onclick="openModal(this)">
+<div class="relative w-full h-[240px] overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Rugged white Toyota Fortuner Sigma 4 SUV parked angled in an open air paved dealership forecourt under sunny daytime skies in Punjab Pakistan." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyQvjKdagFPwWzo8GvrYq827WkXSpyplmi7TR5SySG82t0ONkp-beiMS5lGnkq15M5NHw6FkeyZe7lojzTffPqyrf8KSj-RdO-MAfNGzRoP4Zv9IRJVirZ9pRebR65VkgAkLVK-Rqt1_8j_i6HfC1-cO3XXpR_m2_-rRybei0AnrlgP-XyI8VUyuT0HPqHDCQ6hNs5Dz1p1Dz0U0KRGUpxE1LMgqKNRpZEAx1iXyA"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 08 • TOYOTA FORTUNER
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-primary-container text-on-primary-container px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 19,800,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">SUV • SUPER WHITE</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">FORTUNER 2.8L SIGMA-4</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">ENGINE</span>
+<span class="text-on-surface uppercase">2.8L 1GD-FTV Turbo Diesel</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">STATUS</span>
+<span class="text-primary-container font-semibold uppercase">AVAILABLE IN LOT</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 9: Hyundai Tucson GLS (SUV - Col span 4) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="suvs" data-condition="1ST OWNER • BUMPER TO BUMPER" data-date="2025-01-25" data-lot="EAST PERIMETER" data-src="placeholder" data-tag="LOT • 09 • HYUNDAI TUCSON" data-title="HYUNDAI TUCSON AWD" data-vin="NX4-110293" onclick="openModal(this)">
+<div class="relative w-full h-[240px] overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern dark grey metallic Hyundai Tucson crossover parked outside an upscale car showroom with glass facade on a bright sunny afternoon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD09Vt_2ykOS8_4ImoP3Go41Cc5zYHcjztTgAohqsLWp6Ncdvq6in0azoKkmG3ozaaD3IFYhmUEdjApbsy0SvF9iacFnU8V6IURgREe5H9dg9QhUQ9sguBCecqQGB7Q3BRhHZDpLGkoiyzIxoaAUe5v4ZIkODxD5tWVCZUaHri-yNFkSMXkn6ilB5jKhepEEDjQ5WzGE_L3asU-VvpMYz5wFbBXgVuBI17l7cJAcN0"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 09 • HYUNDAI TUCSON
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-surface-container-highest text-on-surface px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 7,950,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">CROSSOVER • GRAPHITE GREY</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">TUCSON 2.0L AWD ULTIMATE</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">ODOMETER</span>
+<span class="text-on-surface">22,500 KM</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">ROOF</span>
+<span class="text-on-surface uppercase">Panoramic Sunroof</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 10: Suzuki Swift GLX (Hatchback - Col span 4) -->
+<div class="gallery-item lg:col-span-4 group relative bg-surface-container-lowest cursor-pointer overflow-hidden shadow-sm flex flex-col justify-between" data-category="sedans" data-condition="NEW VEHICLE • UNREGISTERED" data-date="2025-02-02" data-lot="FRONT LINE • LOT" data-src="placeholder" data-tag="LOT • 10 • SUZUKI SWIFT" data-title="SUZUKI SWIFT GLX CVT" data-vin="ZC33S-991024" onclick="openModal(this)">
+<div class="relative w-full h-[240px] overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Fiery red Suzuki Swift GLX hatchback with alloy wheels parked on clean showroom pavers with sharp geometric side profile in morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgIFuSUEdI1L_kHh1C_rLfkQApPzmU5BcvyvD7JdjuZVU04sTzjvplTKj17riPesDclv57AM2rozpM-DQ2YrChZ54s0kBcvAoMYME9Z_6CPL7kiZygosYEHlit1QE3R_pc2fF2r0z8JFpN2k2ZSzaSxQttMv2ithAWrWSycULde9dHhWyhoBAXrjJ-miAvVfU5sse42BKo_cHiCo3P9CWmRFr060EBQKmX-8RSEoY"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1 font-label-md text-label-md uppercase tracking-wider">
+              LOT • 10 • SUZUKI SWIFT
+            </span>
+</div>
+<div class="absolute bottom-space-sm right-space-sm">
+<span class="bg-primary-container text-on-primary-container px-space-sm py-0.5 font-label-md text-label-md font-semibold">PKR 4,650,000</span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">HATCHBACK • SOLID FIRE RED</div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">SWIFT 1.2L DUALJET GLX</h3>
+</div>
+<div class="mt-space-md pt-space-xs space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">CRUISE CONTROL</span>
+<span class="text-on-surface uppercase">Factory Fitted</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary">AIRBAGS</span>
+<span class="text-on-surface">6 SRS AIRBAGS</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Showroom Walkthrough Video Feature Section -->
+<section class="w-full bg-inverse-surface text-inverse-on-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="font-label-md text-label-md uppercase tracking-wider text-primary-fixed">VIDEO RECORD • 30-SEC SEQUENCE</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-inverse-on-surface mt-1">SHOWROOM FLOOR WALKTHROUGH</h2>
+</div>
+<div class="font-label-sm text-label-sm uppercase text-secondary-fixed-dim max-w-sm">
+          Uncut camera roll of current active inventory at Jinah Chowk premises recorded 48 hours ago.
+        </div>
+</div>
+<!-- Stylized Video Player Preview -->
+<div class="relative w-full h-[400px] sm:h-[500px] lg:h-[560px] bg-on-surface overflow-hidden shadow-xl group">
+<div class="w-full h-full bg-cover bg-center" data-alt="Wide panoramic interior shot of an automotive showroom in Pakistan filled with pristine sedans and SUVs on polished light grey tiled floor under bright overhead LED lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBlSyW3MnEfNSEs1_rGhXt9iSlAmTKg-_UB-ZfPLYV_wWRvMK8nhU_Q6mfcJOyPqZBvO5YPognd8BO5OFcSboj07ptKjVWGyO5t3TV4QUXTJSISnATuCX_XeanubzQ1dAYLUo6tKbPH7Sfqikdehuqhx6JKxWxceDNvpCgMR49kuEssNij2zTG_jvzOa-fjNs47KSnyASXk4H8bn6UCvcPoN-xt4EILx2hA4c62Bwk')">
+<div class="w-full h-full bg-on-surface/50 backdrop-blur-[1px] flex flex-col justify-between p-space-md sm:p-space-lg transition-all duration-300 group-hover:bg-on-surface/40">
+<!-- Video Header Strip -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-inverse-on-surface font-semibold">REC • 4K 60FPS</span>
+<span class="hidden sm:inline-block font-label-sm text-label-sm text-secondary-fixed-dim">| AUDIO MUTED BY DEFAULT</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-inverse-on-surface bg-inverse-surface/80 px-space-sm py-1">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+<span>DASKA CAM 01</span>
+</div>
+</div>
+<!-- Central Big Play Trigger -->
+<div class="self-center flex flex-col items-center gap-space-sm text-center">
+<button aria-label="Play Showroom Tour Video" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-transform" id="videoPlayBtn">
+<span class="material-symbols-outlined text-[42px] sm:text-[48px] ml-1">play_arrow</span>
+</button>
+<div class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface bg-inverse-surface/90 px-space-md py-1 mt-2">
+                START 30-SEC IMMERSIVE TOUR
+              </div>
+</div>
+<!-- Video Progress & Details Footer -->
+<div class="space-y-space-xs">
+<div class="w-full bg-secondary/50 h-1 overflow-hidden">
+<div class="bg-primary-container h-full w-2/5"></div>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-1 pt-1 font-label-sm text-label-sm text-secondary-fixed-dim">
+<span class="text-inverse-on-surface font-medium uppercase">
+                  SHOWROOM WALKTHROUGH • DASKA CIRCULAR ROAD [AUDIO MUTED BY DEFAULT]
+                </span>
+<div class="flex items-center gap-space-md">
+<span>TIMECODE: 00:12 / 00:30</span>
+<span class="text-primary-fixed uppercase font-semibold">VERIFIED HD</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Inspection Points Beneath Video -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mt-space-md">
+<div class="bg-surface-container-high/10 p-space-md">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-primary-fixed uppercase">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>TRANSPARENCY STANDARD</span>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface mt-1">No studio trickery. Every photo and recording captures the vehicle under authentic showroom daylight.</p>
+</div>
+<div class="bg-surface-container-high/10 p-space-md">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-primary-fixed uppercase">
+<span class="material-symbols-outlined text-[16px]">security</span>
+<span>CLEAR TITLE ONLY</span>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface mt-1">Guaranteed original excise tax tokens, genuine computerized books, and CPLC/Police cleared files.</p>
+</div>
+<div class="bg-surface-container-high/10 p-space-md">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-primary-fixed uppercase">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>IN-PERSON TEST DRIVES</span>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface mt-1">All 18 units parked on the forecourt are fueled and prepared for immediate customer road trials.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Showroom Visit & Physical Map Ledger Strip -->
+<section class="max-w-7xl mx-auto px-margin py-space-xl w-full">
+<div class="bg-surface-container-lowest p-space-lg shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-7 space-y-space-sm">
+<div class="inline-block bg-primary-container text-on-primary-container px-space-sm py-0.5 font-label-sm text-label-sm uppercase">
+            PHYSICAL VERIFICATION
+          </div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface">
+            SEE ANY VEHICLE IN PERSON AT JINAH CHOWK
+          </h2>
+<p class="font-body-md text-body-md text-secondary">
+            Photographs are rigorous, but an in-person door slam, engine rumble, and chassis inspection builds absolute certainty. We welcome third-party PakWheels or CarFirst mechanics at our premises anytime.
+          </p>
+<div class="pt-space-sm flex flex-wrap gap-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">HOIST AVAILABLE ON SITE</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">DIGITAL PAINT TESTER ON-SITE</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">INSTANT TOKEN PAYMENT RECORD</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container p-space-md flex flex-col justify-between h-full">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">SHOWROOM ADDRESS</div>
+<div class="font-headline-sm text-headline-sm uppercase text-on-surface mt-1">CIRCULAR ROAD, DASKA</div>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Opposite National Bank, Jinah Chowk, Distt. Sialkot, Punjab.</p>
+</div>
+<div class="mt-space-md pt-space-sm space-y-space-sm">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-secondary">CONTACT LOT INCHARGE:</span>
+<span class="text-on-surface font-semibold">0300-0401681</span>
+</div>
+<a class="w-full bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary py-space-sm px-space-md flex items-center justify-center gap-space-xs font-label-lg text-label-lg uppercase transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">navigation</span>
+<span>GET DIRECTIONS TO FORECOURT</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vehicle Ledger Modal (Lightbox) -->
+<div class="fixed inset-0 z-50 hidden bg-on-surface/90 backdrop-blur-sm flex items-center justify-center p-space-sm sm:p-space-lg" id="galleryModal" onclick="handleBackdropClick(event)">
+<div class="bg-surface-container-lowest max-w-5xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative flex flex-col" onclick="event.stopPropagation()">
+<!-- Modal Top Ledger Bar -->
+<div class="bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm flex items-center justify-between sticky top-0 z-10">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 bg-primary-container"></span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary-fixed" id="modalPlateTag">
+            LOT • RECORD
+          </span>
+</div>
+<button aria-label="Close vehicle details" class="text-inverse-on-surface hover:text-primary-fixed p-1 flex items-center justify-center transition-colors" onclick="closeModal()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+<!-- Left: Image Viewer (Spans 7 cols) -->
+<div class="lg:col-span-7 bg-surface-dim relative flex items-center justify-center min-h-[300px] lg:min-h-[440px]">
+<img alt="Vehicle inspection view" class="w-full h-full max-h-[500px] object-contain bg-on-surface" id="modalImage" src=""/>
+<div class="absolute bottom-2 left-2 bg-on-surface/75 text-inverse-on-surface px-space-sm py-1 font-label-sm text-label-sm uppercase">
+            OFFICIAL KMAAL MOTERS RECORD
+          </div>
+</div>
+<!-- Right: Ledger Data Sheet (Spans 5 cols) -->
+<div class="lg:col-span-5 p-space-md sm:p-space-lg flex flex-col justify-between bg-surface-container-low">
+<div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">REGISTRATION FILE AUDIT</div>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface mt-1 leading-tight" id="modalTitle">
+              VEHICLE TITLE
+            </h3>
+<!-- Red & Ink Accent lines -->
+<div class="w-full my-space-sm">
+<div class="h-[2px] w-full bg-primary-container"></div>
+<div class="h-[3px] w-full bg-inverse-surface mt-[2px]"></div>
+</div>
+<!-- Ledger Table -->
+<div class="space-y-space-xs mt-space-md">
+<div class="flex justify-between py-1 font-label-sm text-label-sm">
+<span class="text-secondary uppercase">DATE ON LOT</span>
+<span class="text-on-surface font-semibold uppercase" id="modalDate">-</span>
+</div>
+<div class="flex justify-between py-1 font-label-sm text-label-sm">
+<span class="text-secondary uppercase">PHYSICAL LOCATION</span>
+<span class="text-on-surface uppercase" id="modalLot">-</span>
+</div>
+<div class="flex justify-between py-1 font-label-sm text-label-sm">
+<span class="text-secondary uppercase">CONDITION RATING</span>
+<span class="text-primary-container font-semibold uppercase" id="modalCondition">-</span>
+</div>
+<div class="flex justify-between py-1 font-label-sm text-label-sm">
+<span class="text-secondary uppercase">CHASSIS / AUDIT ID</span>
+<span class="text-on-surface uppercase font-mono" id="modalVin">-</span>
+</div>
+<div class="flex justify-between py-1 font-label-sm text-label-sm">
+<span class="text-secondary uppercase">INSPECTOR</span>
+<span class="text-on-surface uppercase">M. KMAAL (SHOWROOM LEAD)</span>
+</div>
+</div>
+<!-- Guarantee Callout -->
+<div class="bg-surface-container p-space-sm mt-space-md">
+<div class="font-label-sm text-label-sm text-primary-container uppercase font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>ORIGINAL PAPERS GUARANTEED</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Verified against Punjab Excise Database. Complete chain of ownership verified and archived at our Jinah Chowk office.</p>
+</div>
+</div>
+<!-- Bottom Actions -->
+<div class="mt-space-lg space-y-space-xs pt-space-sm">
+<a class="w-full bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary py-space-sm px-space-md flex items-center justify-center gap-space-xs font-label-lg text-label-lg uppercase transition-colors" href="tel:03000401681">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>INQUIRE ABOUT THIS LOT RECORD</span>
+</a>
+<button class="w-full bg-surface-container-high hover:bg-surface-dim text-on-surface py-space-sm font-label-sm text-label-sm uppercase transition-colors" onclick="closeModal()">
+              RETURN TO GALLERY
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Interactive Script for Filtering & Modal -->
+<script>
+    // Gallery Filtering
+    const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Reset classes
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-inverse-surface', 'text-inverse-on-surface', 'shadow-sm');
+          b.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        });
+
+        // Activate clicked
+        btn.classList.add('bg-inverse-surface', 'text-inverse-on-surface', 'shadow-sm');
+        btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+
+        const filter = btn.getAttribute('data-category');
+
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.style.display = 'flex';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Lightbox / Modal Functionality
+    const modal = document.getElementById('galleryModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalPlateTag = document.getElementById('modalPlateTag');
+    const modalDate = document.getElementById('modalDate');
+    const modalLot = document.getElementById('modalLot');
+    const modalCondition = document.getElementById('modalCondition');
+    const modalVin = document.getElementById('modalVin');
+
+    function openModal(card) {
+      const src = card.getAttribute('data-src');
+      const title = card.getAttribute('data-title');
+      const tag = card.getAttribute('data-tag');
+      const date = card.getAttribute('data-date');
+      const lot = card.getAttribute('data-lot');
+      const condition = card.getAttribute('data-condition');
+      const vin = card.getAttribute('data-vin');
+
+      modalImage.src = src;
+      modalTitle.textContent = title;
+      modalPlateTag.innerHTML = tag;
+      modalDate.textContent = date;
+      modalLot.textContent = lot;
+      modalCondition.textContent = condition;
+      modalVin.textContent = vin;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function handleBackdropClick(event) {
+      if (event.target === modal) {
+        closeModal();
+      }
+    }
+
+    // Escape Key Listener
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+    // Toggle Metrics / Spec lines
+    const toggleBtn = document.getElementById('viewToggleBtn');
+    let metricsVisible = true;
+    toggleBtn.addEventListener('click', () => {
+      metricsVisible = !metricsVisible;
+      const specBlocks = document.querySelectorAll('.gallery-item .mt-space-md.pt-space-xs');
+      specBlocks.forEach(el => {
+        el.style.display = metricsVisible ? 'block' : 'none';
+      });
+      toggleBtn.querySelector('span:last-child').textContent = metricsVisible ? 'HIDE METRICS' : 'SHOW METRICS';
+    });
+
+    // Video Play Trigger notification simulation
+    const videoBtn = document.getElementById('videoPlayBtn');
+    videoBtn.addEventListener('click', () => {
+      alert("Loading full 4K showroom stream for Jinah Chowk, Daska...");
+    });
+  </script>
+</div></main><footer class="w-full bg-on-surface text-inverse-on-surface"><div class="w-full"><div class="h-[2px] w-full bg-primary-container"></div><div class="h-[4px] w-full bg-inverse-surface mt-[3px]"></div></div><div class="max-w-7xl mx-auto px-margin py-space-xl grid grid-cols-1 md:grid-cols-3 gap-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-sm"><img alt="Kmaal Moters Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLq7_4etXS-gZOBS20M_ln5Fq0xO09dTI0hF4Bg88g_gT4Qx7klM7ULJcXHsdW4_xjIzZwrU5zIiwgAjVasxvIlFPVTU4LdXCfKc5hEkwC2W6IYmyk0A4zPRPD4Jhl3y8CtNbCf02yg_sh8Wvf5dxU1ZYqGNj2rJAjsDR1prkAVBMnol65zZc8wNAVO2nangQHOWmyrx6HT4QYUeJktMZFDSmo419SSUkmgPkanpc"/><span class="font-headline-sm text-headline-sm uppercase text-inverse-on-surface">Kmaal Moters</span></div><p class="font-body-sm text-body-sm text-secondary-fixed-dim">We deal in all types of new &amp; used cars.</p><p class="font-body-sm text-body-sm text-inverse-on-surface">Jinah Chowk, Circular Road, Daska, Distt. Sialkot</p><p class="font-label-lg text-label-lg text-inverse-on-surface">0300-0401681 / 0300-7747102</p></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase text-secondary-fixed-dim">NAVIGATION</span><div class="grid grid-cols-2 gap-space-sm"><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="home" href="#">HOME</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="our-cars" href="#">CARS</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="gallery" href="#">GALLERY</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="services" href="#">SERVICES</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="about-us" href="#">ABOUT</a><a class="font-label-lg text-label-lg uppercase text-inverse-on-surface hover:text-primary-fixed transition-colors" data-path="contact-us" href="#">CONTACT</a><a class="font-label-lg text-label-lg uppercase text-secondary-fixed-dim hover:text-inverse-on-surface transition-colors" href="#">PRIVACY</a></div></div><div class="flex flex-col items-start md:items-end justify-between gap-space-md"><div class="w-28 h-28 rounded-full border border-secondary flex items-center justify-center text-center p-space-sm"><span class="font-label-sm text-label-sm uppercase text-inverse-on-surface">KM · TRUTH IS OUR WORTH</span></div><a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg uppercase text-primary-fixed hover:text-inverse-on-surface transition-colors" data-path="contact-us" href="#"><span class="material-symbols-outlined text-[18px]">location_on</span>OPEN IN MAPS</a></div></div><div class="border-t border-secondary/40"><div class="max-w-7xl mx-auto px-margin py-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm"><span class="font-label-md text-label-md text-secondary-fixed-dim">© 2025 Kmaal Moters. All rights reserved.</span><span class="font-label-md text-label-md uppercase text-secondary-fixed-dim">DASKA · SIALKOT</span></div></div></footer></body></html>
