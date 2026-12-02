@@ -28,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenPrivacy }) => 
         <div className="space-y-3">
           <div className="w-[240px] h-[64px] overflow-hidden bg-white rounded-[2px] flex items-center justify-center">
             <img
-              src="/assets/Footer Logo.png"
+              src="/assets/footer-logo.png"
               alt="Kmaal Moters Footer Logo — Truth Is Our Worth"
               className="w-full h-full object-cover scale-[1.18]"
             />

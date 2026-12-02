@@ -21,7 +21,7 @@ export const ShowroomSeal: React.FC<ShowroomSealProps> = ({
       className={`${sizeClass} shrink-0 rounded-full overflow-hidden bg-white flex items-center justify-center ${borderClass} ${className}`}
     >
       <img
-        src="/assets/Monogram.jfif"
+        src="/assets/monogram.jpg"
         alt="Kmaal Moters Monogram — Truth Is Our Worth"
         className="w-full h-full object-cover scale-[1.35]"
       />

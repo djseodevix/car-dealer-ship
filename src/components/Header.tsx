@@ -38,7 +38,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
         >
           <div className="h-9 w-9 shrink-0 rounded-full overflow-hidden bg-white flex items-center justify-center border border-inverse-on-surface/30">
             <img
-              src="/assets/Monogram.jfif"
+              src="/assets/monogram.jpg"
               alt="Kmaal Moters Monogram"
               className="w-full h-full object-cover scale-[1.35]"
             />

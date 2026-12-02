@@ -23,7 +23,7 @@ const HOME_GALLERY_TILES = [
     badge: 'LOT 01 · FORECOURT',
     colClass: 'md:col-span-7 min-h-[240px]',
     imgClass: 'w-full h-full min-h-[240px] max-h-[320px] object-cover',
-    src: '/assets/Gallery ShowCase Images (1).jpeg',
+    src: '/assets/gallery-image-1.jpg',
     alt: 'Kmaal Moters showroom exterior and forecourt at Jinah Chowk Daska',
   },
   {
