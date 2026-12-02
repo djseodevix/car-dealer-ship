@@ -1,0 +1,28 @@
+# Kmaal Moters
+
+> New and used car dealership at Jinah Chowk, Circular Road, Daska, District Sialkot, Punjab, Pakistan. "Truth Is Our Worth."
+
+## Business Particulars
+- **Name:** Kmaal Moters
+- **Tagline:** We deal in all types of new & used cars.
+- **Motto:** Truth Is Our Worth
+- **Address:** Jinah Chowk, Circular Road, Daska, Distt. Sialkot, Punjab 51010, Pakistan
+- **Hours:** Monday – Saturday, 09:00 AM – 08:00 PM PKT
+- **Chief Executive:** Ali Hassan (0300-0401681)
+- **Co-Partner:** Muhammad Safdar (0300-7747102)
+
+## Website Sections
+- **Home (`/`):** Dealership overview, featured vehicles, services index, showroom gallery, and visit details.
+- **Our Cars (`/#our-cars`):** Current showroom vehicle listings with detailed specification sheets.
+- **Gallery (`/#gallery`):** Showroom photos and walkthrough videos from Jinah Chowk, Daska.
+- **Services (`/#services`):** Buying, selling/consignment, car exchange, inspection & condition check, and documentation/biometric transfer guidance.
+- **About Us (`/#about-us`):** Dealership story, particulars of the business ledger, and downloadable profile.
+- **Contact Us (`/#contact-us`):** Direct WhatsApp links to Ali Hassan and Muhammad Safdar, showroom location, and WhatsApp inquiry form.
+
+## Featured Vehicles
+- White Toyota Hilux Revo (Double Cabin) — 2017–2020, 2.8L Diesel / 2.7L Petrol, Automatic, 4x4, Punjab (AUU 076)
+- White Toyota Fortuner — 2017–2021, 2.7L Petrol (VVTi) / 2.8L Diesel, Automatic, 4x2 / 4x4, AHC 033
+- Toyota Land Cruiser Prado (TX / TX-L) — 2018–2021, 2.7L Petrol / 2.8L Diesel, Automatic, 4x4, Applied for Registration
+- Black Kia Sportage — 2019–2022, 2.0L Petrol / 1.6 Turbo, Automatic
+- Black Lexus LX (LX 570 / LX 600 Style) — 2016–2021, 5.7L V8 Petrol, Automatic
+- White Toyota Corolla — 2019, 1.8L, Automatic, Petrol, 42,000 KM

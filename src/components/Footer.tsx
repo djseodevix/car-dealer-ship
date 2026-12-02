@@ -26,11 +26,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenPrivacy }) => 
       <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-10">
         {/* Column 1: Brand & Address */}
         <div className="space-y-3">
-          <div className="inline-block bg-white px-3 py-1.5 rounded-[2px]">
+          <div className="w-[240px] h-[64px] overflow-hidden bg-white rounded-[2px] flex items-center justify-center">
             <img
               src="/assets/Footer Logo.png"
               alt="Kmaal Moters Footer Logo — Truth Is Our Worth"
-              className="h-9 w-auto object-contain"
+              className="w-full h-full object-cover scale-[1.18]"
             />
           </div>
           <p className="text-[13px] font-medium text-secondary-fixed-dim">
