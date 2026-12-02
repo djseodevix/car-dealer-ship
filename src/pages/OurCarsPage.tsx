@@ -19,7 +19,7 @@ interface OurCarsPageProps {
 }
 
 type StatusFilter = 'all' | 'NEW' | 'USED';
-type MakeFilter = 'all' | 'toyota' | 'honda' | 'suzuki' | 'kia';
+type MakeFilter = 'all' | 'toyota' | 'honda' | 'suzuki' | 'kia' | 'lexus';
 
 export const OurCarsPage: React.FC<OurCarsPageProps> = ({ onSelectCar }) => {
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
@@ -80,22 +80,14 @@ export const OurCarsPage: React.FC<OurCarsPageProps> = ({ onSelectCar }) => {
               </p>
             </div>
 
-            {/* Quick Dial Status Box */}
-            <div className="bg-surface-container-lowest p-4 border border-surface-dim flex items-center gap-4 shrink-0">
-              <div className="w-10 h-10 bg-primary-container text-on-primary-container flex items-center justify-center">
-                <PhoneCall className="w-5 h-5" aria-hidden="true" />
+            {/* Direct Desk Inquiry Text */}
+            <div className="shrink-0">
+              <div className="font-mono text-[10px] text-secondary uppercase">
+                DIRECT DESK INQUIRY
               </div>
-              <div>
-                <div className="font-mono text-[10px] text-secondary uppercase">
-                  DIRECT DESK INQUIRY
-                </div>
-                <a
-                  href={`tel:${SHOWROOM_INFO.primaryPhone.replace(/-/g, '')}`}
-                  className="font-display font-extrabold text-[20px] text-on-surface hover:text-primary transition-colors tabular-nums"
-                >
-                  {SHOWROOM_INFO.primaryPhone}
-                </a>
-              </div>
+              <span className="font-display font-extrabold text-[20px] text-on-surface tabular-nums block">
+                {SHOWROOM_INFO.primaryPhone}
+              </span>
             </div>
           </div>
 
@@ -106,26 +98,15 @@ export const OurCarsPage: React.FC<OurCarsPageProps> = ({ onSelectCar }) => {
       {/* Sticky Utilitarian Filter Bar */}
       <section className="sticky top-[76px] z-40 w-full bg-surface-container-lowest/95 backdrop-blur border-b border-surface-dim shadow-sm">
         <div className="max-w-7xl mx-auto px-6 py-2.5 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
-          {/* Status Filter Buttons */}
+          {/* Status Filter: ALL only */}
           <div className="flex items-center gap-1 overflow-x-auto pb-1 md:pb-0">
-            {(['all', 'NEW', 'USED'] as StatusFilter[]).map((status) => {
-              const isActive = statusFilter === status;
-              const label = status === 'all' ? 'ALL' : status;
-              return (
-                <button
-                  key={status}
-                  type="button"
-                  onClick={() => setStatusFilter(status)}
-                  className={`px-4 py-1.5 font-mono text-[11px] font-medium uppercase border transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                    isActive
-                      ? 'bg-on-surface text-inverse-on-surface border-on-surface'
-                      : 'bg-surface-container text-on-surface border-surface-dim hover:bg-surface-dim'
-                  }`}
-                >
-                  {label}
-                </button>
-              );
-            })}
+            <button
+              type="button"
+              onClick={() => setStatusFilter('all')}
+              className="px-4 py-1.5 font-mono text-[11px] font-medium uppercase border transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-on-surface text-inverse-on-surface border-on-surface"
+            >
+              ALL
+            </button>
           </div>
 
           {/* Search & Make Filter */}
@@ -142,9 +123,10 @@ export const OurCarsPage: React.FC<OurCarsPageProps> = ({ onSelectCar }) => {
               >
                 <option value="all">ALL MAKES</option>
                 <option value="toyota">TOYOTA</option>
+                <option value="kia">KIA</option>
+                <option value="lexus">LEXUS</option>
                 <option value="honda">HONDA</option>
                 <option value="suzuki">SUZUKI</option>
-                <option value="kia">KIA</option>
               </select>
               <ChevronDown
                 className="w-4 h-4 absolute right-2 top-2.5 pointer-events-none text-secondary"

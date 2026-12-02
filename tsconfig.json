@@ -24,5 +24,6 @@
     "allowImportingTsExtensions": true,
     "noEmit": true
   },
-  "exclude": ["dist"]
+  "include": ["src", "vite.config.ts"],
+  "exclude": ["dist", "node_modules", "car-dealer-ship-AI-Studio-Build", "stitch_kmaal_moters_dealership_website"]
 }

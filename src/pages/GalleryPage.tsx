@@ -15,7 +15,7 @@ import {
   Clock,
 } from 'lucide-react';
 import { GalleryCategory, GalleryItem, PageId } from '../types';
-import { GALLERY_ITEMS, SHOWROOM_IMAGES, SHOWROOM_INFO } from '../data/showroomData';
+import { GALLERY_ITEMS, SHOWROOM_IMAGES, SHOWROOM_INFO, SHOWROOM_VIDEOS } from '../data/showroomData';
 import { DoubleRule } from '../components/DoubleRule';
 import { SmartImage } from '../components/SmartImage';
 
@@ -150,49 +150,14 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
 
       {/* Filter & Controls Toolbar */}
       <section className="max-w-7xl mx-auto px-6 pb-6 w-full">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 bg-surface-container p-2.5">
+        <div className="flex items-center justify-between gap-4 bg-surface-container p-2.5">
           <div className="flex flex-wrap items-center gap-1.5">
-            {(
-              [
-                { id: 'all', label: `ALL (${counts.all})` },
-                { id: 'lot', label: `SHOWROOM LOT (${counts.lot})` },
-                { id: 'sedans', label: `SEDANS & HATCHBACKS (${counts.sedans})` },
-                { id: 'suvs', label: `SUVS (${counts.suvs})` },
-              ] as Array<{ id: 'all' | GalleryCategory; label: string }>
-            ).map((btn) => {
-              const isActive = activeCategory === btn.id;
-              return (
-                <button
-                  key={btn.id}
-                  type="button"
-                  onClick={() => setActiveCategory(btn.id)}
-                  className={`px-4 py-2 font-mono text-[12px] sm:text-[13px] font-medium uppercase transition-colors cursor-pointer whitespace-nowrap ${
-                    isActive
-                      ? 'bg-inverse-surface text-inverse-on-surface shadow-sm'
-                      : 'bg-surface-container-lowest text-on-surface hover:bg-surface-container-high'
-                  }`}
-                >
-                  {btn.label}
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
-            <span className="font-mono text-[10px] uppercase text-secondary tracking-wider hidden md:inline">
-              CLICK IMAGE TO EXPAND LEDGER
-            </span>
             <button
               type="button"
-              onClick={() => setMetricsVisible((prev) => !prev)}
-              className="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-lowest border border-surface-dim text-on-surface font-mono text-[10px] uppercase hover:bg-surface-dim transition-colors cursor-pointer whitespace-nowrap"
+              onClick={() => setActiveCategory('all')}
+              className="px-4 py-2 font-mono text-[12px] sm:text-[13px] font-medium uppercase transition-colors cursor-pointer whitespace-nowrap bg-inverse-surface text-inverse-on-surface shadow-sm"
             >
-              {metricsVisible ? (
-                <EyeOff className="w-4 h-4" aria-hidden="true" />
-              ) : (
-                <Eye className="w-4 h-4" aria-hidden="true" />
-              )}
-              <span>{metricsVisible ? 'HIDE METRICS' : 'SHOW METRICS'}</span>
+              {`ALL (${counts.all})`}
             </button>
           </div>
         </div>
@@ -421,6 +386,42 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+
+          {/* Real Showroom Walkthrough Videos */}
+          <div className="mt-6 pt-6 border-t border-surface-dim/20">
+            <div className="flex items-center justify-between mb-4">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-primary-fixed">
+                SHOWROOM WALKTHROUGH VIDEOS ({SHOWROOM_VIDEOS.length})
+              </span>
+              <span className="font-mono text-[10px] uppercase text-secondary-fixed-dim">
+                JINAH CHOWK · CIRCULAR ROAD · DASKA
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {SHOWROOM_VIDEOS.map((vid) => (
+                <div
+                  key={vid.id}
+                  className="bg-surface-container-high/10 border border-surface-dim/20 flex flex-col overflow-hidden"
+                >
+                  <div className="px-3 py-2 border-b border-surface-dim/15 flex items-center justify-between">
+                    <span className="font-mono text-[10px] uppercase tracking-wider text-inverse-on-surface">
+                      {vid.badge}
+                    </span>
+                  </div>
+                  <video
+                    controls
+                    preload="metadata"
+                    poster={vid.poster}
+                    aria-label={vid.alt}
+                    title={vid.title}
+                    className="w-full aspect-video object-cover bg-black"
+                  >
+                    <source src={vid.src} type="video/mp4" />
+                  </video>
+                </div>
+              ))}
             </div>
           </div>
 

@@ -34,11 +34,13 @@ export default function App() {
   const [preselectedService, setPreselectedService] = useState<string | undefined>(undefined);
 
   useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
     const onHashChange = () => {
       const next = window.location.hash.replace('#', '') as PageId;
-      if (VALID_PAGES.includes(next)) {
-        setActivePage(next);
-      }
+      setActivePage(VALID_PAGES.includes(next) ? next : 'home');
+      window.scrollTo(0, 0);
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
@@ -53,7 +55,7 @@ export default function App() {
       }
       setActivePage(page);
       window.location.hash = page === 'home' ? '' : page;
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo(0, 0);
     },
     []
   );

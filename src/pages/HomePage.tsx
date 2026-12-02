@@ -7,6 +7,7 @@ import {
   SERVICES_LIST,
   SHOWROOM_IMAGES,
   SHOWROOM_INFO,
+  SHOWROOM_VIDEOS,
 } from '../data/showroomData';
 import { DoubleRule } from '../components/DoubleRule';
 import { ShowroomSeal } from '../components/ShowroomSeal';
@@ -22,43 +23,43 @@ const HOME_GALLERY_TILES = [
     badge: 'LOT 01 · FORECOURT',
     colClass: 'md:col-span-7 min-h-[240px]',
     imgClass: 'w-full h-full min-h-[240px] max-h-[320px] object-cover',
-    src: SHOWROOM_IMAGES.showroomExterior,
-    alt: 'Kmaal Moters Showroom Forecourt',
+    src: '/assets/Gallery ShowCase Images (1).jpeg',
+    alt: 'Kmaal Moters showroom exterior and forecourt at Jinah Chowk Daska',
   },
   {
-    badge: 'LOT 02 · PROFILE',
+    badge: 'LOT 02 · HILUX REVO',
     colClass: 'md:col-span-5 min-h-[240px]',
     imgClass: 'w-full h-full min-h-[240px] max-h-[320px] object-cover',
-    src: SHOWROOM_IMAGES.corolla,
-    alt: 'Toyota Corolla on Showroom Lot',
+    src: SHOWROOM_IMAGES.hiluxRevo,
+    alt: 'White Toyota Hilux Revo Double Cabin AUU 076 at Kmaal Moters showroom',
   },
   {
-    badge: 'LOT 03 · CIVIC LOT',
+    badge: 'LOT 03 · FORTUNER',
     colClass: 'md:col-span-4 min-h-[200px]',
     imgClass: 'w-full h-full min-h-[200px] max-h-[240px] object-cover',
-    src: SHOWROOM_IMAGES.civic,
-    alt: 'Honda Civic Sedan',
+    src: SHOWROOM_IMAGES.fortuner,
+    alt: 'White Toyota Fortuner AHC 033 parked at Kmaal Moters',
   },
   {
-    badge: 'LOT 04 · CITY CAR',
+    badge: 'LOT 04 · PRADO',
     colClass: 'md:col-span-4 min-h-[200px]',
     imgClass: 'w-full h-full min-h-[200px] max-h-[240px] object-cover',
-    src: SHOWROOM_IMAGES.alto,
-    alt: 'Suzuki Alto Hatchback',
+    src: SHOWROOM_IMAGES.prado,
+    alt: 'Toyota Land Cruiser Prado TX/TX-L at Kmaal Moters showroom',
   },
   {
-    badge: 'LOT 05 · SUV LOT',
+    badge: 'LOT 05 · LEXUS LX',
     colClass: 'md:col-span-4 min-h-[200px]',
     imgClass: 'w-full h-full min-h-[200px] max-h-[240px] object-cover',
-    src: SHOWROOM_IMAGES.sportage,
-    alt: 'Kia Sportage SUV',
+    src: SHOWROOM_IMAGES.lexusLx,
+    alt: 'Black Lexus LX 570 style SUV at Kmaal Moters Daska',
   },
 ];
 
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCar }) => {
   const [mapLoaded, setMapLoaded] = useState(false);
 
-  const featuredCars = CAR_INVENTORY.slice(0, 4);
+  const featuredCars = CAR_INVENTORY;
 
   const scrollToLedger = () => {
     const el = document.getElementById('home-ledger-strip');
@@ -96,12 +97,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCar }) =
               >
                 VIEW OUR CARS →
               </button>
-              <a
-                href={`tel:${SHOWROOM_INFO.primaryPhone.replace(/-/g, '')}`}
-                className="border border-inverse-on-surface text-inverse-on-surface hover:bg-inverse-on-surface hover:text-on-surface px-6 py-4 rounded-[2px] font-mono text-[13px] font-medium uppercase tracking-[0.06em] transition-colors inline-flex items-center gap-2 whitespace-nowrap"
+              <button
+                type="button"
+                onClick={() => onNavigate('gallery')}
+                className="border border-inverse-on-surface text-inverse-on-surface hover:bg-inverse-on-surface hover:text-on-surface px-6 py-4 rounded-[2px] font-mono text-[13px] font-medium uppercase tracking-[0.06em] transition-colors inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
               >
-                CALL THE SHOWROOM
-              </a>
+                VIEW GALLERY
+              </button>
             </div>
           </div>
 
@@ -192,14 +194,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCar }) =
       <section className="w-full bg-surface-container-lowest py-10">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4">
-            <div className="flex items-baseline gap-4">
-              <h2 className="font-display font-extrabold text-[34px] sm:text-[44px] leading-[0.96] tracking-[-0.01em] uppercase text-on-surface">
-                FRESH ON THE LOT
-              </h2>
-              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-secondary tabular-nums">
-                0{CAR_INVENTORY.length} LISTINGS
-              </span>
-            </div>
+            <h2 className="font-display font-extrabold text-[34px] sm:text-[44px] leading-[0.96] tracking-[-0.01em] uppercase text-on-surface">
+              FRESH ON THE LOT
+            </h2>
             <button
               type="button"
               onClick={() => onNavigate('our-cars')}
@@ -211,7 +208,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCar }) =
 
           <DoubleRule variant="light" className="mb-10" />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {featuredCars.map((car) => (
               <article
                 key={car.id}
@@ -416,6 +413,42 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCar }) =
                 />
               </button>
             ))}
+          </div>
+
+          {/* Showroom Videos */}
+          <div className="mt-8 pt-8 border-t border-secondary/30">
+            <div className="flex items-center justify-between pb-4">
+              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-secondary-fixed-dim">
+                SHOWROOM WALKTHROUGH VIDEOS
+              </span>
+              <span className="font-mono text-[10px] uppercase text-secondary-fixed-dim tabular-nums">
+                {SHOWROOM_VIDEOS.length} VIDEOS
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {SHOWROOM_VIDEOS.slice(0, 3).map((vid) => (
+                <div
+                  key={vid.id}
+                  className="bg-inverse-surface border border-secondary/40 flex flex-col overflow-hidden"
+                >
+                  <div className="px-3 py-2 border-b border-secondary/30 flex items-center justify-between">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.06em] text-inverse-on-surface">
+                      {vid.badge}
+                    </span>
+                  </div>
+                  <video
+                    controls
+                    preload="metadata"
+                    poster={vid.poster}
+                    aria-label={vid.alt}
+                    title={vid.title}
+                    className="w-full aspect-video object-cover bg-black"
+                  >
+                    <source src={vid.src} type="video/mp4" />
+                  </video>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

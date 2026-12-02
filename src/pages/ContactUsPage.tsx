@@ -68,11 +68,29 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ preselectedService
     }
 
     const serviceObj = SERVICE_OPTIONS.find((s) => s.value === serviceCategory);
+    const serviceLabel = serviceObj?.label || 'Vehicle Inquiry';
+    const vehicle = vehicleBudget.trim() || 'General Showroom Inquiry';
+    const notes = clientMessage.trim();
+
+    const waText = [
+      `Assalam o Alaikum Kmaal Moters,`,
+      `Name: ${cleanName}`,
+      `Phone: ${cleanPhone}`,
+      `Service: ${serviceLabel}`,
+      `Vehicle/Budget: ${vehicle}`,
+      notes ? `Details: ${notes}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+
+    const waUrl = `https://wa.me/923000401681?text=${encodeURIComponent(waText)}`;
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+
     setSubmittedRecord({
       name: cleanName,
       phone: cleanPhone,
-      serviceLabel: serviceObj?.label || 'Vehicle Inquiry',
-      vehicle: vehicleBudget.trim() || 'General Showroom Inquiry',
+      serviceLabel,
+      vehicle,
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
     });
   };
@@ -134,12 +152,16 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ preselectedService
             </div>
           </div>
 
-          {/* Giant Direct Dial Headline Banners */}
+          {/* Giant Direct WhatsApp Headline Banners */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
             {PARTNERS.map((partner) => (
               <a
                 key={partner.id}
-                href={partner.telHref}
+                href={`https://wa.me/${partner.whatsappNumber}?text=${encodeURIComponent(
+                  `Assalam o Alaikum ${partner.name}, I am contacting Kmaal Moters showroom.`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group bg-surface-container-low hover:bg-surface-container-high border border-surface-dim transition-colors p-5 shadow-sm flex flex-col justify-between"
               >
                 <div className="flex items-center justify-between pb-2">
@@ -148,8 +170,8 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ preselectedService
                       ? 'PRIMARY LINE · CHIEF EXECUTIVE'
                       : 'SECONDARY LINE · CO-PARTNER'}
                   </span>
-                  <span className="font-mono text-[10px] uppercase px-2 py-0.5 bg-surface-container-highest text-on-surface">
-                    TAP TO CALL
+                  <span className="font-mono text-[10px] uppercase px-2 py-0.5 bg-[#1f8a4c] text-white">
+                    WHATSAPP DIRECT
                   </span>
                 </div>
                 <div className="my-2">

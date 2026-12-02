@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { Menu, Phone, User, X } from 'lucide-react';
 import { PageId } from '../types';
-import { PARTNERS, SHOWROOM_IMAGES, SHOWROOM_INFO } from '../data/showroomData';
-import { SmartImage } from './SmartImage';
+import { PARTNERS, SHOWROOM_INFO } from '../data/showroomData';
 
 interface HeaderProps {
   activePage: PageId;
@@ -37,13 +36,11 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
           onClick={() => handleNavClick('home')}
           className="flex items-center gap-2 shrink-0 text-left focus-visible:outline-2 focus-visible:outline-primary-container"
         >
-          <div className="h-8 w-8 shrink-0 overflow-hidden flex items-center justify-center">
-            <SmartImage
-              src={SHOWROOM_IMAGES.logo}
-              alt="Kmaal Moters Logo"
-              className="h-8 w-auto object-contain"
-              fallbackTitle="KM"
-              darkSurface
+          <div className="h-9 w-9 shrink-0 rounded-full overflow-hidden bg-white flex items-center justify-center border border-inverse-on-surface/30">
+            <img
+              src="/assets/Monogram.jfif"
+              alt="Kmaal Moters Monogram"
+              className="w-full h-full object-cover scale-[1.35]"
             />
           </div>
           <span className="font-display font-extrabold text-[20px] leading-none uppercase tracking-tight text-inverse-on-surface whitespace-nowrap shrink-0">
@@ -75,13 +72,6 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
 
         {/* Actions Zone */}
         <div className="flex items-center gap-3 md:gap-4 shrink-0 relative">
-          <a
-            href={`tel:${SHOWROOM_INFO.primaryPhone.replace(/-/g, '')}`}
-            className="hidden sm:inline-block font-mono text-[13px] font-medium tracking-[0.06em] text-inverse-on-surface hover:text-primary-fixed transition-colors whitespace-nowrap shrink-0 tabular-nums"
-          >
-            {SHOWROOM_INFO.primaryPhone}
-          </a>
-
           <button
             type="button"
             onClick={() => handleNavClick('contact-us')}

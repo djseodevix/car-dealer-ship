@@ -7,7 +7,7 @@ export type PageId =
   | 'contact-us';
 
 export type VehicleCondition = 'NEW' | 'USED';
-export type VehicleMake = 'toyota' | 'honda' | 'suzuki' | 'kia' | 'hyundai';
+export type VehicleMake = 'toyota' | 'honda' | 'suzuki' | 'kia' | 'hyundai' | 'lexus';
 
 export interface CarListing {
   id: string;
@@ -24,6 +24,9 @@ export interface CarListing {
   transmissionShort: string;
   fuel: string;
   mileage: string;
+  drive?: string;
+  marketPrice?: string;
+  features?: string;
   summarySpecs: string;
   registration: string;
   fileBadge: string;

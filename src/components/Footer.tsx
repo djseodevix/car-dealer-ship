@@ -1,10 +1,9 @@
 import React from 'react';
 import { MapPin } from 'lucide-react';
 import { PageId } from '../types';
-import { SHOWROOM_IMAGES, SHOWROOM_INFO } from '../data/showroomData';
+import { SHOWROOM_INFO } from '../data/showroomData';
 import { DoubleRule } from './DoubleRule';
 import { ShowroomSeal } from './ShowroomSeal';
-import { SmartImage } from './SmartImage';
 
 interface FooterProps {
   onNavigate: (page: PageId) => void;
@@ -26,29 +25,19 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenPrivacy }) => 
       <DoubleRule variant="dark" />
       <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-10">
         {/* Column 1: Brand & Address */}
-        <div className="space-y-2">
-          <div className="flex items-center gap-2">
-            <div className="h-8 w-8 shrink-0 overflow-hidden flex items-center justify-center">
-              <SmartImage
-                src={SHOWROOM_IMAGES.logo}
-                alt="Kmaal Moters Logo"
-                className="h-8 w-auto object-contain"
-                fallbackTitle="KM"
-                darkSurface
-              />
-            </div>
-            <span className="font-display font-extrabold text-[20px] uppercase text-inverse-on-surface">
-              Kmaal Moters
-            </span>
+        <div className="space-y-3">
+          <div className="inline-block bg-white px-3 py-1.5 rounded-[2px]">
+            <img
+              src="/assets/Footer Logo.png"
+              alt="Kmaal Moters Footer Logo — Truth Is Our Worth"
+              className="h-9 w-auto object-contain"
+            />
           </div>
           <p className="text-[13px] font-medium text-secondary-fixed-dim">
             {SHOWROOM_INFO.tagline}
           </p>
           <p className="text-[13px] font-medium text-inverse-on-surface">
             {SHOWROOM_INFO.addressFull}
-          </p>
-          <p className="font-mono text-[13px] font-medium tracking-[0.06em] text-inverse-on-surface tabular-nums">
-            {SHOWROOM_INFO.primaryPhone} / {SHOWROOM_INFO.secondaryPhone}
           </p>
         </div>
 
@@ -97,7 +86,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenPrivacy }) => 
       <div className="border-t border-secondary/40">
         <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span className="font-mono text-[11px] font-medium tracking-[0.06em] text-secondary-fixed-dim">
-            © 2025 Kmaal Moters. All rights reserved.
+            © 2026 Kmaal Moters. All rights reserved.
           </span>
           <span className="font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-secondary-fixed-dim">
             DASKA · SIALKOT

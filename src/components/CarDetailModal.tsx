@@ -31,13 +31,15 @@ export const CarDetailModal: React.FC<CarDetailModalProps> = ({ car, onClose }) 
   )}`;
 
   const specRows = [
-    { label: 'CONDITION STATUS', value: car.status },
-    { label: 'CERTIFIED MILEAGE', value: car.mileage },
+    { label: 'APPROX YEAR', value: car.year },
+    { label: 'CONDITION STATUS', value: car.inspectionNote || car.status },
     { label: 'DISPLACEMENT / ENGINE', value: car.engineFull },
     { label: 'TRANSMISSION TYPE', value: car.transmissionFull },
-    { label: 'EXTERIOR PAINT GRADE', value: car.color },
-    { label: 'EXCISE / FILE STATUS', value: car.fileStatus },
-    { label: 'ODOMETER AUDIT', value: car.odometerAudit },
+    ...(car.drive ? [{ label: 'DRIVE', value: car.drive }] : []),
+    { label: 'REGISTRATION', value: car.registration },
+    { label: 'EXTERIOR COLOR', value: car.color },
+    { label: 'MILEAGE / AUDIT', value: car.mileage !== 'CALL FOR DETAILS' ? car.mileage : car.odometerAudit },
+    ...(car.features ? [{ label: 'COMMON FEATURES', value: car.features }] : []),
   ];
 
   return (
