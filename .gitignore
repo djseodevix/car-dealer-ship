@@ -6,6 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
-Assets/
+/Assets/
 car-dealer-ship-AI-Studio-Build/
 stitch_kmaal_moters_dealership_website/
