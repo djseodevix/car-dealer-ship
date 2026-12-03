@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { CarListing, GalleryItem, PageId } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -87,6 +88,7 @@ export default function App() {
       <CarDetailModal car={selectedCar} onClose={() => setSelectedCar(null)} />
       <GalleryModal item={selectedGalleryItem} onClose={() => setSelectedGalleryItem(null)} />
       <PrivacyModal open={privacyOpen} onClose={() => setPrivacyOpen(false)} />
+      <Analytics />
     </div>
   );
 }
