@@ -41,6 +41,8 @@ export const SHOWROOM_INFO = {
   googleMapsUrl: 'https://maps.google.com/?q=Jinah+Chowk+Circular+Road+Daska+Sialkot',
   primaryPhone: '0300-0401681',
   secondaryPhone: '0300-7747102',
+  email: 'info@kmaalmoters.com',
+  emailHref: 'mailto:info@kmaalmoters.com',
   whatsappPrimary: 'https://wa.me/923000401681',
   whatsappSecondary: 'https://wa.me/923007747102',
 };

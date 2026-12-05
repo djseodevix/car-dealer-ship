@@ -1,5 +1,5 @@
 import React from 'react';
-import { MapPin } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 import { PageId } from '../types';
 import { SHOWROOM_INFO } from '../data/showroomData';
 import { DoubleRule } from './DoubleRule';
@@ -39,6 +39,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenPrivacy }) => 
           <p className="text-[13px] font-medium text-inverse-on-surface">
             {SHOWROOM_INFO.addressFull}
           </p>
+          <a
+            href={SHOWROOM_INFO.emailHref}
+            className="inline-flex items-center gap-1.5 font-mono text-[13px] font-medium uppercase tracking-[0.06em] text-primary-fixed hover:text-inverse-on-surface transition-colors"
+          >
+            <Mail className="w-[16px] h-[16px]" aria-hidden="true" />
+            {SHOWROOM_INFO.email}
+          </a>
         </div>
 
         {/* Column 2: Navigation */}
