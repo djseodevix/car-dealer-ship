@@ -411,6 +411,7 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
                     </span>
                   </div>
                   <video
+                    muted
                     controls
                     preload="metadata"
                     poster={vid.poster}

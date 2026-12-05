@@ -23,7 +23,7 @@ const HOME_GALLERY_TILES = [
     badge: 'LOT 01 · FORECOURT',
     colClass: 'md:col-span-7 min-h-[240px]',
     imgClass: 'w-full h-full min-h-[240px] max-h-[320px] object-cover',
-    src: '/assets/gallery-image-1.jpg',
+    src: SHOWROOM_IMAGES.showroomExterior,
     alt: 'Kmaal Moters showroom exterior and forecourt at Jinah Chowk Daska',
   },
   {
@@ -437,6 +437,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCar }) =
                     </span>
                   </div>
                   <video
+                    muted
                     controls
                     preload="metadata"
                     poster={vid.poster}
